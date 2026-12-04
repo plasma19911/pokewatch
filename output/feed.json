@@ -1,30 +1,69 @@
 {
- "generated": "2026-12-04T11:08:41.753305+00:00",
+ "generated": "2026-12-04T13:03:10.623316+00:00",
  "builder": "2026-07-25g",
  "count": 150,
- "new": 1,
+ "new": 6,
  "items": [
   {
-   "title": "Schlechte Nachrichten für alle, die in Zukunft Pokémon-Karten kaufen wollen - Giga",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb0pmd00wa2tUMkRURUU2Qjk0N1lLWUlpOVNjVi14VFduenpJdHRSSlZBellEbzhVT3Z0TGxfOC1jQTQ1dDhUMHVrcDJkc3BkRWNtTk1WWlhoSUJqOEhXYV9wbXNSeWFHNzdXN2R6a2k1Uk13UUVBY3Mza2VEYjFteUI2SEVBZUxYcl9aUmZBTnFiX1VfQjFhQW1qOHM1MjJkdkpuZU1iSVZoVURLZ0x1cmZCUy1ERjgweDR6TXBQVTlMYnRvN01R?oc=5",
-   "source": "Giga",
+   "title": "Five fake Pokémon cards, ¥6,000 on a flea-market app, and a man in Japan still got arrested. New Fine Print: PSA says fakes rose 125%, and the law follows the whole chain. Sell lic",
+   "url": "https://bsky.app/profile/tokyoticker.bsky.social/post/3n3tpvbzjhc2y",
+   "source": "@tokyoticker.bsky.social",
    "platform": "news",
-   "published": "2026-12-04T08:32:00+00:00",
-   "summary": "Schlechte Nachrichten für alle, die in Zukunft Pokémon-Karten kaufen wollen Giga",
+   "published": "2026-12-04T11:49:04.536000+00:00",
+   "summary": "Five fake Pokémon cards, ¥6,000 on a flea-market app, and a man in Japan still got arrested. New Fine Print: PSA says fakes rose 125%, and the law follows the whole chain. Sell licensed goods? \"I didn't know\" is a weak shield.\n\ntokyoticker.substack.com/p/charizard-...",
    "author": "",
-   "category": "szene",
+   "category": "einbruch",
+   "region": "int",
+   "country": "",
+   "image": "",
+   "domain": "citynewswinnipeg.com",
+   "logo": "",
+   "score": 3,
+   "matched": [
+    "pokemon",
+    "pokémon",
+    "theft"
+   ],
+   "first_seen": "2026-12-04T13:03:10.606765+00:00",
+   "related": [
+    {
+     "title": "Winnipeg police arrest man in $70K theft of Pokémon cards from Mulvey Market - CityNews Winnipeg",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMmp1bjA1VkRLY1diZzVra3k5eTZMZWE1YUQyVTg3QmN5cVEwVkstUTduWnV2M0VWdFpId3JTSHVjbWZlZ1Ftb1FqZDFVSWpTRHZHanVGY1ZEMW90cDZqR29acm94Y0l1bFNPOW12MmEtbXhZQlJnRDlWSnZmcGduUHEwaE1URzB4?oc=5",
+     "source": "CityNews Winnipeg",
+     "published": "2026-12-03T19:35:50+00:00"
+    }
+   ],
+   "report_count": 2
+  },
+  {
+   "title": "POL-SE: 20261203.3 - Sülfeld: Drogenpakete neben Feldweg gefunden",
+   "url": "https://www.presseportal.de/blaulicht/pm/19027/6403413",
+   "source": "Presseportal.de - Schleswig-Holstein",
+   "platform": "rss",
+   "published": "2026-12-04T12:30:00+01:00",
+   "summary": "Sülfeld (ots) - Am Mittwoch in der vergangenen Woche (25.11.2026) fand ein Spaziergänger in einem Gebüsch neben einem Feldweg bei Tönningstedt mehrere Päckchen mit Drogen. Der Finder meldete seine Entdeckung der Polizei, die in der Folge rund ...",
+   "author": "",
+   "category": "behoerden",
    "region": "de",
    "country": "",
    "image": "",
-   "domain": "giga.de",
+   "domain": "presseportalde-schleswig-holstein.de",
    "logo": "",
-   "score": 1,
+   "score": 9,
    "matched": [
-    "news:de"
+    "muster:versand",
+    "polizei"
    ],
-   "first_seen": "2026-12-04T11:03:16.614831+00:00",
-   "related": [],
-   "report_count": 1
+   "first_seen": "2026-12-03T17:03:34.835880+00:00",
+   "related": [
+    {
+     "title": "POL-CE: Briefkasten zerstört - Polizei sucht Zeugen",
+     "url": "https://www.presseportal.de/blaulicht/pm/59457/6403959",
+     "source": "Presseportal.de - Niedersachsen",
+     "published": "2026-12-04T12:30:00+01:00"
+    }
+   ],
+   "report_count": 2
   },
   {
    "title": "Winnipeg police say they've arrested Pokémon card thief who tried to catch 'em all \nwww.cbc.ca/news/canada/...",
@@ -50,7 +89,7 @@
    "related": [
     {
      "title": "Winnipeg police arrest man after $70k worth of Pokémon cards stolen in September - CTV News",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYm5FcmxNTXNjNjVQNHBic2pQOVo0bFNMRjU1cUhvZVBzUS04TWIwZ3ZNNk9SaGlIb09abkcydHRnXzk3czllcXNVVi1tdzcyNkNXRGh1NUlBbGgwZ1BLZmpRaklWb0QtMUoxTzllUWliYnY0bDhzdDZiX1Jzb2lIVFRrbGxCbTlTQ01PNndpX0dGUmw4MVlGM09LQ1NKZzBlQUZOcmVaM2E1V1hnX25iT0E0R3hoYjhRQzdBNw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOWR2emlib2dfQVdrb3N0MjI0QVBqNFhIX25kT2RjdzM5VWF5SkgwZDBQLXQ3aXBxTmZLWGo3VlhzZFBWeVlzN3dFcDFSQjdJbjVhYmZiM1drblhMNjliM3R6ZzhtWnJQMVY3VWxZcy1OYzBWcG0tWjB2a25uSEQ2a3FJRDdnRm02VHh1SWtneDhQQzVYNV8wblBBTnk2dUkzYmd1UGp1b2Q1d1RGVkZWdVVvOXJvZDY3TTkwM1VCWU5GTy1VeFhF?oc=5",
      "source": "CTV News",
      "published": "2026-12-03T20:25:51+00:00"
     },
@@ -120,30 +159,6 @@
    "report_count": 1
   },
   {
-   "title": "Winnipeg police arrest man in $70K theft of Pokémon cards from Mulvey Market - CityNews Winnipeg",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMmp1bjA1VkRLY1diZzVra3k5eTZMZWE1YUQyVTg3QmN5cVEwVkstUTduWnV2M0VWdFpId3JTSHVjbWZlZ1Ftb1FqZDFVSWpTRHZHanVGY1ZEMW90cDZqR29acm94Y0l1bFNPOW12MmEtbXhZQlJnRDlWSnZmcGduUHEwaE1URzB4?oc=5",
-   "source": "CityNews Winnipeg",
-   "platform": "news",
-   "published": "2026-12-03T19:35:50+00:00",
-   "summary": "Winnipeg police arrest man in $70K theft of Pokémon cards from Mulvey Market CityNews Winnipeg",
-   "author": "",
-   "category": "einbruch",
-   "region": "int",
-   "country": "",
-   "image": "",
-   "domain": "citynewswinnipeg.com",
-   "logo": "",
-   "score": 3,
-   "matched": [
-    "pokemon",
-    "pokémon",
-    "theft"
-   ],
-   "first_seen": "2026-12-03T21:03:53.711142+00:00",
-   "related": [],
-   "report_count": 1
-  },
-  {
    "title": "Police recover $6,000 worth of Pokémon cards in big theft - Winnipeg Sun",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObUdlZmJHMmxhd3hQSk9ZLUVHbWFVeHdmRFYtU3AxV2ctY2V6Y1AtYnhmcFJFNEpjaUZoRWFOcVJQNFgyTGoxNWJYWXNDakhUQ1Rxd2habFdvUUdoNnhwNllBb3BpTUlRckhWWjk0cXV5YjhmT2IzdDB5MTcxWUpVS2RkVFFBOFNHZUFRWE1ZTXlYOWFqcHVWN3owOFcyNnlXTDJfVWlmS1VsSHp6QXV3QkRIRWZCeXJMcDZ1YnBNWHhfUzlmcjlheV81aVVaY0tiRWUxdG9hOXhhTHBETlVhd1Bn?oc=5",
    "source": "Winnipeg Sun",
@@ -179,15 +194,66 @@
    "region": "de",
    "country": "",
    "image": "",
-   "domain": "pokemon.com",
+   "domain": "bisafans.de",
    "logo": "",
    "score": 1,
    "matched": [
     "news:de"
    ],
    "first_seen": "2026-12-03T19:03:30.689536+00:00",
-   "related": [],
-   "report_count": 1
+   "related": [
+    {
+     "title": "Premiumpass-Belohnungen für Dezember 2026 in Pokémon-Sammelkartenspiel-Pocket verfügbar - Bisafans.de",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORjR3eXYydnJNMU0tLThnQ2FCMldibTdYMl9mX3Fadmx4eWt4dDFrM0tibWR2WGtlTlB5M0F1Qk1JNmIycjZUTkhSYW5kLS1JdG80YW9tZ09mRUJreEpzYlJQUGJVOEwtYVVUa0k2OXRIMEtoV3RwWk13TUd2LXIyZnZNaF9McHVlRTVfemFCcTNoaXR2aVNwSkxuT2Qtdl96VmJySmdYNzEwV2VVUGI0OXc5REtEeUxOZ1JqRVU0WVoxZkRobUZUakgzQUIyOWZuMjFFNkdXVzF4emFLZFE?oc=5",
+     "source": "Bisafans.de",
+     "published": "2026-12-01T12:32:00+00:00"
+    }
+   ],
+   "report_count": 2
+  },
+  {
+   "title": "Burglary Suspect Arrested After Allegedly Trying to Sell Stolen Cards Back to Shop - Sports Collectors Daily",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORlpDTXZiRG9ldWszcktvZDdJeDhWTzdnTXk1NFJ5VjF6UWlWVkg1YmZrbDE3WDYza1psb2kwUUp4cVI2OFRjZE16aGMzT2RjZjNvWVQwYVBUR0tGZTkxTFgwU1VvX3ZxYW9oYlF3V1huUTQ0dER2cXJBaklUT0hQV1ZQejA0bmJtUGhCa3BUa0N3VGVyZlJqMWJXc05NZWw4aVc3WWY4UmpFUmhpb0JjVVUxS1FJQklGRG1PUktR?oc=5",
+   "source": "Sports Collectors Daily",
+   "platform": "news",
+   "published": "2026-12-03T15:51:06+00:00",
+   "summary": "Burglary Suspect Arrested After Allegedly Trying to Sell Stolen Cards Back to Shop Sports Collectors Daily",
+   "author": "",
+   "category": "einbruch",
+   "region": "int",
+   "country": "",
+   "image": "",
+   "domain": "wricabc8news.com",
+   "logo": "",
+   "score": 4,
+   "matched": [
+    "arrested",
+    "card shop",
+    "stolen",
+    "trading card"
+   ],
+   "first_seen": "2026-12-03T01:03:18.515238+00:00",
+   "related": [
+    {
+     "title": "Man arrested after trying to sell stolen trading cards back to Hanover card shop - WRIC ABC 8News",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYmFoZW84eGFZVmdEV25SOGJvU2xwOGtvNjN5OUJ2Snk0bHlMTnhHRVBZMDg5WF9KRUZCblFxT1d2dDZPTzBhNWpYVll6Y2VHMUdzb2IzQzVwSEZBdzdoSDBuLTRvNklrWjU3S2tBTDAtWlRaaHAtVFBCSkREUkstLUpCX2o1ZlVjSEc1blRtT1hwUmRnUjFMYkp5eHA0d3phZndB0gGoAUFVX3lxTE5KWTVaSDlZbEhrRjRhNmtmNWI3WGxhc3lNX3JLNG9nejBFRm1ESG41YlZMeWI0V0tRMHItTnJJOWlmbTRkMmFrMy0xWXVLeDNOMjEteTVUcFZRLTBncEhIVDlSLXBNdDRxLUtNSVFvRW4xN2I4ZlNFQlFDRkFTSkFOSGpiWktPYUJXLWVVbUdiTnE3RnF3bEl4OVNxWXByUG40bGI2SlpPVQ?oc=5",
+     "source": "WRIC ABC 8News",
+     "published": "2026-12-01T23:55:09+00:00"
+    },
+    {
+     "title": "Day After $10,000 Burglary, Suspect Tries To Sell Stolen Trading Cards Back To Store - nationalenquirer.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdGozYmFwLVl2a3dGREtoYTN6d1JfMTI0blpmZE5vY0xRY1MwU0MycGFKQW1LdWdnemVnS3V2WW9qRTlVeFktZnN4SXlHTjdTTEtyVnp5N09JQVRFMHZsZ3otb0FPeXZpMkdLRjhETFlQVkVYWERRWXJaRm9FQS1zQk43V2xGY0tOYWExUTM3UEhNT09PYVRuM1hyUnc5YjhaeEl6bVlBWWJhOUpJNnM0VQ?oc=5",
+     "source": "nationalenquirer.com",
+     "published": "2026-12-03T15:00:53+00:00"
+    },
+    {
+     "title": "Day After $10,000 Burglary, Suspect Tries To Sell Stolen Trading Cards Back To Store - NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOXVFTmdieC1NeDJPVlVtWTBRc1c2OTVsRG0zak5ELUc1ek1XYk9NY2NmdzVuUENDNVc0d0szZXcyZHJlZE9mbXc4d3ZwSzFkNG9zTlAzOC1QZmVQOGt0T2VsN0w0OEp5OTF4ektyYlNfMjVJdzVOeDEwRmxxd1N2TzMyVWg5VW0zSXNIQTQ5WG91X29yOTUwSDZmS0ZCWUFzVmFlZC1xUEh2UTdlOHVGUklwSC03eF9vSWF0MFpjdDkzRld3UVZ3NnJKZDN0NExHbC1LTEZKekhvb3hyclEyT1NJSzg?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-03T15:51:06+00:00"
+    }
+   ],
+   "report_count": 4
   },
   {
    "title": "If you’re jonesing for another story of wild fraud and the creative methods used to identify it then you could do worse than Pokemon’s WILD alpha / beta trading card scam which was",
@@ -242,75 +308,6 @@
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRnJwUklTUFdYMFlTNHppcFcyUHVGbzV2OF85eGU5TVFPQ3RMa3VsVDlaUjY3OTVGNHBIYlFOb3pfY0gzQ09TSGZ2OHF2Wmx2RXotdUYtUjNsZTY2UDRHT0dEeEJBWFNScG5uY1NfcWxJT2pyaU15Qkxib1RldXNNOFZLUmxER1VLajFBWHk5em5ydFNE?oc=5",
      "source": "Bristol Live",
      "published": "2026-12-03T15:10:00+00:00"
-    }
-   ],
-   "report_count": 2
-  },
-  {
-   "title": "Burglary Suspect Arrested After Allegedly Trying to Sell Stolen Cards Back to Shop - Sports Collectors Daily",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORlpDTXZiRG9ldWszcktvZDdJeDhWTzdnTXk1NFJ5VjF6UWlWVkg1YmZrbDE3WDYza1psb2kwUUp4cVI2OFRjZE16aGMzT2RjZjNvWVQwYVBUR0tGZTkxTFgwU1VvX3ZxYW9oYlF3V1huUTQ0dER2cXJBaklUT0hQV1ZQejA0bmJtUGhCa3BUa0N3VGVyZlJqMWJXc05NZWw4aVc3WWY4UmpFUmhpb0JjVVUxS1FJQklGRG1PUktR?oc=5",
-   "source": "Sports Collectors Daily",
-   "platform": "news",
-   "published": "2026-12-03T15:00:53+00:00",
-   "summary": "Burglary Suspect Arrested After Allegedly Trying to Sell Stolen Cards Back to Shop Sports Collectors Daily",
-   "author": "",
-   "category": "einbruch",
-   "region": "int",
-   "country": "",
-   "image": "",
-   "domain": "wricabc8news.com",
-   "logo": "",
-   "score": 4,
-   "matched": [
-    "arrested",
-    "card shop",
-    "stolen",
-    "trading card"
-   ],
-   "first_seen": "2026-12-03T01:03:18.515238+00:00",
-   "related": [
-    {
-     "title": "Man arrested after trying to sell stolen trading cards back to Hanover card shop - WRIC ABC 8News",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYmFoZW84eGFZVmdEV25SOGJvU2xwOGtvNjN5OUJ2Snk0bHlMTnhHRVBZMDg5WF9KRUZCblFxT1d2dDZPTzBhNWpYVll6Y2VHMUdzb2IzQzVwSEZBdzdoSDBuLTRvNklrWjU3S2tBTDAtWlRaaHAtVFBCSkREUkstLUpCX2o1ZlVjSEc1blRtT1hwUmRnUjFMYkp5eHA0d3phZndB0gGoAUFVX3lxTE5KWTVaSDlZbEhrRjRhNmtmNWI3WGxhc3lNX3JLNG9nejBFRm1ESG41YlZMeWI0V0tRMHItTnJJOWlmbTRkMmFrMy0xWXVLeDNOMjEteTVUcFZRLTBncEhIVDlSLXBNdDRxLUtNSVFvRW4xN2I4ZlNFQlFDRkFTSkFOSGpiWktPYUJXLWVVbUdiTnE3RnF3bEl4OVNxWXByUG40bGI2SlpPVQ?oc=5",
-     "source": "WRIC ABC 8News",
-     "published": "2026-12-01T23:55:09+00:00"
-    },
-    {
-     "title": "Day After $10,000 Burglary, Suspect Tries To Sell Stolen Trading Cards Back To Store - nationalenquirer.com",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdGozYmFwLVl2a3dGREtoYTN6d1JfMTI0blpmZE5vY0xRY1MwU0MycGFKQW1LdWdnemVnS3V2WW9qRTlVeFktZnN4SXlHTjdTTEtyVnp5N09JQVRFMHZsZ3otb0FPeXZpMkdLRjhETFlQVkVYWERRWXJaRm9FQS1zQk43V2xGY0tOYWExUTM3UEhNT09PYVRuM1hyUnc5YjhaeEl6bVlBWWJhOUpJNnM0VQ?oc=5",
-     "source": "nationalenquirer.com",
-     "published": "2026-12-03T15:00:53+00:00"
-    }
-   ],
-   "report_count": 3
-  },
-  {
-   "title": "POL-SE: 20261203.3 - Sülfeld: Drogenpakete neben Feldweg gefunden",
-   "url": "https://www.presseportal.de/blaulicht/pm/19027/6403413",
-   "source": "Presseportal.de - Schleswig-Holstein",
-   "platform": "youtube",
-   "published": "2026-12-03T15:43:40+01:00",
-   "summary": "Sülfeld (ots) - Am Mittwoch in der vergangenen Woche (25.11.2026) fand ein Spaziergänger in einem Gebüsch neben einem Feldweg bei Tönningstedt mehrere Päckchen mit Drogen. Der Finder meldete seine Entdeckung der Polizei, die in der Folge rund ...",
-   "author": "Serhasch",
-   "category": "szene",
-   "region": "de",
-   "country": "",
-   "image": "https://i1.ytimg.com/vi/h4kcz5OV2_s/hqdefault.jpg",
-   "domain": "serhasch.de",
-   "logo": "",
-   "score": 8,
-   "matched": [
-    "muster:szene",
-    "pokemon",
-    "pokémon"
-   ],
-   "first_seen": "2026-12-03T17:03:34.835880+00:00",
-   "related": [
-    {
-     "title": "GUT INVESTIERTE 200€ GEFUNDEN",
-     "url": "https://www.youtube.com/watch?v=h4kcz5OV2_s",
-     "source": "Serhasch",
-     "published": "2026-11-29T08:00:02+00:00"
     }
    ],
    "report_count": 2
@@ -468,7 +465,7 @@
     },
     {
      "title": "Pokémon TCG Pocket: Legende des Silbernen Meeres - neues Booster-Pack angekündigt - Gameswelt",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdDFoNVM5YlROeHp6LThsR2lPVk5ySnktUGNFMWtyWE0xVER3RUFFZU1NVkx3dzJYNDJBcXdURWFhdDV1cy1GWnFXeWNvWHdxY3ZmTU1OYkpicmhGOWE4bF9lRDdYUkhNaXF4REUyUHRVbFktbWs3MDVuTjNNZmpfV3BsZ0Jhb0tPSUFiNm4wUm1JdUZ6Xy1Ud0UwNnN4R1RGcjdXcGtOU21IWkRUZFBEWktkZ1R4R1k?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTGRKNktOTGFHdzgxbzRfNjZLajMxaUhGQkxZSEUybi1FVEhtWHFWaXp1U0Z1SExQMzZYMTVWUGFDdVVELUpMWk1lWDQ2N0VZa0c2V3ZXcUg5bUUzWmRSenRjYUN1MllPSWU5aFFYRDlaYmtxNlg1YU9nUHZFOWRTcU04UUI1N3AwUGJiZzk2eHFsOVZYWGQtOEV6SEpBNE1pNnhyVjNfQUtMX2pRVGdZaGk1aVJ6bms?oc=5",
      "source": "Gameswelt",
      "published": "2026-12-02T14:19:00+00:00"
     },
@@ -528,7 +525,7 @@
    "region": "de",
    "country": "",
    "image": "",
-   "domain": "bisafans.de",
+   "domain": "stuttgarternachrichten.de",
    "logo": "",
    "score": 1,
    "matched": [
@@ -537,21 +534,21 @@
    "first_seen": "2026-12-03T08:23:39.562186+00:00",
    "related": [
     {
-     "title": "Premiumpass-Belohnungen für Dezember 2026 in Pokémon-Sammelkartenspiel-Pocket verfügbar - Bisafans.de",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORjR3eXYydnJNMU0tLThnQ2FCMldibTdYMl9mX3Fadmx4eWt4dDFrM0tibWR2WGtlTlB5M0F1Qk1JNmIycjZUTkhSYW5kLS1JdG80YW9tZ09mRUJreEpzYlJQUGJVOEwtYVVUa0k2OXRIMEtoV3RwWk13TUd2LXIyZnZNaF9McHVlRTVfemFCcTNoaXR2aVNwSkxuT2Qtdl96VmJySmdYNzEwV2VVUGI0OXc5REtEeUxOZ1JqRVU0WVoxZkRobUZUakgzQUIyOWZuMjFFNkdXVzF4emFLZFE?oc=5",
-     "source": "Bisafans.de",
-     "published": "2026-12-01T12:32:00+00:00"
+     "title": "Pokémon bei McDonald's: So sehen die neuen Karten und Spielzeuge aus - Stuttgarter Nachrichten",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTlMwMk9PRG9faEJFUDJvTTFmNXBxaWRhanNBRlk1NTctOGJIOFl1MTRidXJMOHZEd25WS3BZWmlINFRlSy05bVFsZGlkWXdoeldWcEdqdHpUZGtmc2tOUU0tN0hRaG5mOUozUnJHdkVCeE9Wb3g2WXk4SDlmdG4wX2RNSTREOUpIcXhkVUtQRFJxTTVveXl2X1FIeUtIR0F6Y1BWMDVTWlhIOVF2VkNXSnpmUWJ4Umx0STJlRjFSY3VJZw?oc=5",
+     "source": "Stuttgarter Nachrichten",
+     "published": "2026-12-03T07:12:02+00:00"
     }
    ],
    "report_count": 2
   },
   {
-   "title": "More Las Vegas card shops targeted in alleged scam - KLAS 8 News Now",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb1FiRkZnX1hrNWJWaXREOFd4NUVQZnNlc2FzMzlIbnUtWXpDVU5QMmJUanZ4OWRuQ2s2RjktZWxlT0dHRWlMclZEcEV2LXVYSWNNR2RXYTN1eFFVb1BPMHBHX0xLcVBwNlNsWFJBOW4zaUNaU2ZTWU1abktiaFRKZHFKVU9Ic1Y3UWfSAY8BQVVfeXFMT3h4ak9RR1lTbW9kTEFKT1l4cnNEY3Z4YnVJZk1HNUV6aFg2ZmZZOTZDeWpjYWJzTEkzVU5PckhOWUY2bU5WdUxaNUxmYjd4QU04Zm1oLVFKRDdVazc2YkE4N2F4UTBpSEVHNFFkeFlVYUJjUVFJUEJzZTJwRDEzQ1RIbzVjU3VHbnVENXVqWVE?oc=5",
+   "title": "More Las Vegas card shops targeted in alleged scam – KLAS - KLAS 8 News Now",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmQ4U2FxSXJscFk1X3JRZGlBTkNBeDk0aXlWbEExZjNKcW1KTmFGZEJXckpzV0EzOUR3UlotU3FUNVpJM0NDdXBfS2duM1BIME1lYkdCT19NaFRyTVpxZDE4ZFNvdWw1d0pNT3NGMXdDczhJb3pLdG55V2ZSRk5HdnBSUDdLeXRNR1ZaSy10SXQ5Q1lCZnc?oc=5",
    "source": "KLAS 8 News Now",
    "platform": "news",
-   "published": "2026-12-03T06:14:58+00:00",
-   "summary": "More Las Vegas card shops targeted in alleged scam KLAS 8 News Now",
+   "published": "2026-12-03T07:20:00+00:00",
+   "summary": "More Las Vegas card shops targeted in alleged scam – KLAS KLAS 8 News Now",
    "author": "",
    "category": "betrug",
    "region": "int",
@@ -564,9 +561,22 @@
     "card shop",
     "scam"
    ],
-   "first_seen": "2026-12-03T07:03:27.407172+00:00",
-   "related": [],
-   "report_count": 1
+   "first_seen": "2026-12-03T15:03:33.933621+00:00",
+   "related": [
+    {
+     "title": "More Las Vegas card shops targeted in alleged scam - KLAS 8 News Now",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb1FiRkZnX1hrNWJWaXREOFd4NUVQZnNlc2FzMzlIbnUtWXpDVU5QMmJUanZ4OWRuQ2s2RjktZWxlT0dHRWlMclZEcEV2LXVYSWNNR2RXYTN1eFFVb1BPMHBHX0xLcVBwNlNsWFJBOW4zaUNaU2ZTWU1abktiaFRKZHFKVU9Ic1Y3UWfSAY8BQVVfeXFMT3h4ak9RR1lTbW9kTEFKT1l4cnNEY3Z4YnVJZk1HNUV6aFg2ZmZZOTZDeWpjYWJzTEkzVU5PckhOWUY2bU5WdUxaNUxmYjd4QU04Zm1oLVFKRDdVazc2YkE4N2F4UTBpSEVHNFFkeFlVYUJjUVFJUEJzZTJwRDEzQ1RIbzVjU3VHbnVENXVqWVE?oc=5",
+     "source": "KLAS 8 News Now",
+     "published": "2026-12-03T06:14:58+00:00"
+    },
+    {
+     "title": "More Las Vegas card shops targeted in alleged scam - Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2bnR4aGVyYmFXSS1qVV9DbGJjMWUzMWc0MHF0WEpSNVFPYWthSVNPcWxwV01Wb2lVN09iYVRmSUs3VTNGVVJaWmVURmhlWHVZcmlCaVdzLWN2N0tMZ2cxNnQ3YlFVOGhtUjcxRWw0dmw4YUtHaFRkeF8zV3RvUzA?oc=5",
+     "source": "Yahoo",
+     "published": "2026-12-03T07:20:00+00:00"
+    }
+   ],
+   "report_count": 3
   },
   {
    "title": "Markham Card Store Break-Ins: Insurance & Legal Steps for Owners - UL Lawyers",
@@ -617,85 +627,56 @@
    "report_count": 5
   },
   {
-   "title": "Police Arrest Two in PokeMall TCG Burglary - Wisevoter",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbWNKOHFnXzRnalBJYzNKajVuWXliWGxWbDN2UXEyT29oMHdOZDBOM3gxY3FFZEdKYWtBbGZCUjlHQXNYSEIxZVRiT1kzekdEVDVETmpzU2JMXzVxUHZQZG5IaWVSekxzSllGQTFHalpucVJoY3Itd2hGc2VuQWNsbVZTZExuT2tveEFBdjJWUDVmTGd4aEd5Y0FCMnFFb3dMWVE2ekNR?oc=5",
-   "source": "Wisevoter",
-   "platform": "news",
-   "published": "2026-12-03T04:24:54+00:00",
-   "summary": "Police Arrest Two in PokeMall TCG Burglary Wisevoter",
-   "author": "",
-   "category": "einbruch",
-   "region": "int",
-   "country": "",
-   "image": "",
-   "domain": "wisevoter.com",
-   "logo": "",
-   "score": 3,
-   "matched": [
-    "burglar",
-    "burglary",
-    "tcg"
-   ],
-   "first_seen": "2026-12-03T19:03:30.690062+00:00",
-   "related": [],
-   "report_count": 1
-  },
-  {
-   "title": "Smyths Toys verkauft heute Ultra-Premium-Kollektion vom 30-Jahre-Pokémon-Set zum UVP - Giga",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYThRNXQ4a3Y3NTBreHA2b09qSmdZYnBVbk1MMjlkdXJnOU9OVkZmX2E4UVRsbWFTek9Mdk1VTUhOOG56VjA2Y1JKc3V2ejVnUTBKd0FvZTdBd0hMbVdLZEpIWmI4MTExeE5XSU1CS1F1dmVBQmFvTEFRbGxjbm1Ibk1udFpoWk15TEdvbFFHUU8zVDBrZ2FMS1JKOTdiNFNCLXpoQTNTMWNuRGZ6U0tTbmJjbTBqZTZEcy1MVG8xLVRRbk9sdXFFRHIwSkRmSEZuOHZj?oc=5",
-   "source": "Giga",
+   "title": "Anderswo bis zu 430 Euro: Pokémon-Ultra-Premium-Kollektionen mit 30 Boostern bei Amazon zum Normalpreis - PC Games (DE)",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQW5vdXR1OGVFT2xFblBrOGxXQV9hcWtpdHFIWEhqTENNTUJpVk42cFkzSUpNS1R4SmlXbmVIUGoyVFMzVWpzY25iSk9TeEZESU11eERRYnV0TmlmdE9JOF8xdXNUNE9RandCaXotVnhJX09udXRWcE5xX1BEVnJBTFRJeXlJQkV5S3l1RTJBeWNnNnQzeTNpSEx5a09xcTNu?oc=5",
+   "source": "PC Games (DE)",
    "platform": "news",
    "published": "2026-12-03T04:21:00+00:00",
-   "summary": "Smyths Toys verkauft heute Ultra-Premium-Kollektion vom 30-Jahre-Pokémon-Set zum UVP Giga",
+   "summary": "Anderswo bis zu 430 Euro: Pokémon-Ultra-Premium-Kollektionen mit 30 Boostern bei Amazon zum Normalpreis PC Games (DE)",
    "author": "",
    "category": "szene",
    "region": "de",
    "country": "",
    "image": "",
-   "domain": "giga.de",
+   "domain": "pcgamesde.de",
    "logo": "",
    "score": 1,
    "matched": [
     "news:de"
    ],
-   "first_seen": "2026-12-03T09:03:13.897722+00:00",
-   "related": [],
-   "report_count": 1
+   "first_seen": "2026-11-21T15:03:22.757940+00:00",
+   "related": [
+    {
+     "title": "Smyths Toys verkauft heute Ultra-Premium-Kollektion vom 30-Jahre-Pokémon-Set zum UVP - Giga",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYThRNXQ4a3Y3NTBreHA2b09qSmdZYnBVbk1MMjlkdXJnOU9OVkZmX2E4UVRsbWFTek9Mdk1VTUhOOG56VjA2Y1JKc3V2ejVnUTBKd0FvZTdBd0hMbVdLZEpIWmI4MTExeE5XSU1CS1F1dmVBQmFvTEFRbGxjbm1Ibk1udFpoWk15TEdvbFFHUU8zVDBrZ2FMS1JKOTdiNFNCLXpoQTNTMWNuRGZ6U0tTbmJjbTBqZTZEcy1MVG8xLVRRbk9sdXFFRHIwSkRmSEZuOHZj?oc=5",
+     "source": "Giga",
+     "published": "2026-12-03T04:21:00+00:00"
+    }
+   ],
+   "report_count": 2
   },
   {
-   "title": "Florida man accused in Pokemon card heist; $46,000 in cards recovered - Treasure Coast News",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTmgwbDNYQnhhTFg3M3E3M0pOLWRlY1lVX2R5UHRQQ1dJMk9odmdoa19zUlVkNk56S2paaFd3RmxNanlWLWZsVkI5cGJFdDJURW9hYTZWU1QwNWY5QURCcUpUMl92MURFQV9oajBtcTNXc294YjZmQ293RHpsY3RJVGtlT2hKNm9uYS1wNXlnSzk5WXBIQnpOX1pzczYyeGw5cEZDZVdYUFctR3BUa2pBYlAzckpoNmdVQ3lrdkU5aExfelFLYktmQllpWVVERDRQd2hjbFRqcEZFdG8?oc=5",
-   "source": "Treasure Coast News",
+   "title": "UPS worker charged, accused of taking nearly $50,000 worth of Pokémon cards - KBTX News 3",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc0oxNzJneWZ5UU1rVlJXUVRBNXhuVlNJblc1ZGpUYldGRlBXVV80M21xV2phQ0ptWXdhMnA3MnRtUGxvWFJYaS01UlJGVWllV3BkMDJJcW4tdzJpUXFWb0JnUEdLSmpwTXNZU1NhUWJ3ampGTC1BQVB2TUxOaklTd01wRWVSZjlOU0hCcEdPR1B4ZXJTeWplQlJuTzF2MG_SAbMBQVVfeXFMTUhtel85aFJ1OWwyV2pfdURXTGZkejhoYkZCeC04QVl4bS1ySlNQcXJoZWV4a0JlSV92QlhWWVcxSEZ6Ym5CcFR4WC1GaTNOdDRycG9WYnRFdnd2QnJtTDlGZDJWYkpURkhKLTZOY2duLTJlNGdzV1F4SWdDZU5zeDN1SzFFM3ZWTUJsU3RZbFhja1Y5dkdvWl9IeVV5YUt1VWE2VWxqaVhETzQzc2VDNFpSY0U?oc=5",
+   "source": "KBTX News 3",
    "platform": "news",
-   "published": "2026-12-02T20:28:00+00:00",
-   "summary": "Florida man accused in Pokemon card heist; $46,000 in cards recovered Treasure Coast News",
+   "published": "2026-12-02T20:32:05+00:00",
+   "summary": "UPS worker charged, accused of taking nearly $50,000 worth of Pokémon cards KBTX News 3",
    "author": "",
-   "category": "einbruch",
+   "category": "behoerden",
    "region": "int",
-   "country": "USA",
+   "country": "",
    "image": "",
-   "domain": "treasurecoastnews.com",
+   "domain": "kbtxnews3.com",
    "logo": "",
    "score": 3,
    "matched": [
-    "heist",
+    "charged",
     "pokemon",
     "pokémon"
    ],
-   "first_seen": "2026-12-01T17:03:41.665368+00:00",
+   "first_seen": "2026-12-04T13:03:10.607643+00:00",
    "related": [
-    {
-     "title": "UPS worker charged, accused of taking nearly $50,000 worth of Pokémon cards - WTHI-TV",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc25INFZ6S0ZQUVBROWZhWjh3b1lpeEhMSHZlWFFmbHJWN3hiRFlHSTRabmllTnJkWnZheDJWeS1GM3oxbnlMSEkyeDJiTHJLMEh3cG9CUVdKN0dYbGtaak5FdEpGNlh3UkpXZ2ZLbEJUS01xbVk4N3dJRmpZSXVjWks1VE1sRnljVVpVQU5BSXNpV1NwNWR0ZnBObWp5c1VhbEHSAbYBQVVfeXFMTVpEbnBtbEM0S2swZV9OeDBvOWhidjZkRFZTRXF3ZFlKVE1NVzVTdXpxYXpfVVNhTGVIcVI3Y1JMVmh3cmJWamhPWlc1NDJTWXMxTjZJaHVQUGotQW1xUldpdkh5YzYwM1NMeEhKUjVocGthd0I3Z1J1ZTVsa25lSGhUV2F4RVVIaVJBSXo2UWc5b041MXNpZXo2bFpCcW5xMmFuQW5wVlpqbGtLLURCcC1Oel9UQXc?oc=5",
-     "source": "WTHI-TV",
-     "published": "2026-12-02T20:28:00+00:00"
-    },
-    {
-     "title": "UPS worker charged, accused of taking nearly $50,000 worth of Pokémon cards - KCBD",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLVlpM3lKRHI5Sk5xNE13cmRQUkxTd1NKcHlxZld2dzJ6bVBrM0VqUUpreVNtWXhQZmwtaERwWnppaUltRGpDUm13QnZGaVFLRGlsNVBNV3Y1WWR4eUc4TXRKZ2pvQVBfcEZ6aHZHU3NYNi1FM0lFOG93V1Vpcm10WlRoWmF4bUdUSlloVkdwbWZIczBZVklhRThBbldkQ1XSAbMBQVVfeXFMUGNzVFRPd3VvblhxMDBES01XRzlLNHpGMl84d1Nfc3Yzd1p5Q01ZYnRNQWVZTjloVndCOTNLUjZ1R21KeDJRY3ZQWWpkMEhjbUlRM1hVZWVKdERoeHl4YWlWV2VZMFFyYTFoakZueFk3bWN2Ny1kWWlDdmpyUXRIRXgzTXBiOXFaVVZuV2pDcTV5VWs0OElScUZ4TnI3bm8tT2JkR0pkRFVieHVqcE9pdDY5Nkk?oc=5",
-     "source": "KCBD",
-     "published": "2026-12-02T20:28:00+00:00"
-    },
     {
      "title": "UPS worker charged, accused of taking nearly $50,000 worth of Pokémon cards - WLFI",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaHBxbDlOYmVFdTFMM2diSUJ4aE5UWk9WZklMazRGV1Aydmd2ZzltSFhWT2wtczlJb1VrNWxoczlTTlFQXzhDeDJhbkY4UVJGNHQ2bEkwQllWUnJIVV9PX3A2Uzg2cWtBNHNRTlNHUlZ1ZmdCSWlrVDYzcTVENG8zeWdVOWJHYUpjYXdHemFEQXZPemFnMkkxbF9hcjVUaVHSAbMBQVVfeXFMUDg3ZmFlVHZLa0hBNlZnN0lSVDVGRVJ4N1hEempPdUdMUG50d3dFLTFhMnV0ZVhIZG1pVENhNnVQSGRYRUY5alUyQkU1dEJldmJSaENCTWU1U1pJQjEyWkxQcTNHMzF1RFg1ZVY1TWNXLW9IN0JPRjNJT0FKamtlbzd4WldYRlhaTUZMVGZkbWlvWDVOMUR6VTY3ejNZZWhOZ3FKRmtaWnN5YjhsckdZLUhJaFk?oc=5",
@@ -703,35 +684,19 @@
      "published": "2026-12-02T20:28:00+00:00"
     },
     {
+     "title": "UPS worker charged, accused of taking nearly $50,000 worth of Pokémon cards - KCRG",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMy1lWXBLSjFaaG5yTVBXYWFITnJCYXZJdGFMaEw0bVZ6Y3FWU01VN19FeURLRGRPTE5IMmtBT204djZMcmhXMW02aktpVmROalRrTEp4QjdSQVBWcTBzVnYtN0pIMEYxbzRVb3M2VF80Q1VGU1V5T3NzNm9UVTZtaFJmMktwTUxmOVNrTVlndm9MZTBHLVZBd2wtQjJyRTVKNkpNSVNXa0F1cS0xdGp3RkFsQdIBswFBVV95cUxOMy1lWXBLSjFaaG5yTVBXYWFITnJCYXZJdGFMaEw0bVZ6Y3FWU01VN19FeURLRGRPTE5IMmtBT204djZMcmhXMW02aktpVmROalRrTEp4QjdSQVBWcTBzVnYtN0pIMEYxbzRVb3M2VF80Q1VGU1V5T3NzNm9UVTZtaFJmMktwTUxmOVNrTVlndm9MZTBHLVZBd2wtQjJyRTVKNkpNSVNXa0F1cS0xdGp3RkFsQQ?oc=5",
+     "source": "KCRG",
+     "published": "2026-12-02T20:31:03+00:00"
+    },
+    {
      "title": "UPS worker charged, accused of taking nearly $50,000 worth of Pokémon cards - WAFB",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdDk1c3BKRzNYTk5ZN01EUUIyLWplLVJCcmtaeXVBT29uQmpPTFN1dDdKOW5CX19sTTcxZjhfa2NxMGRVSl9OSmdtWXNhcDY3VVZTQTNqa1NmdmVDa0loZ0NtZW9odlkzVnA1REVnRExqQ1NYRkp1RkY4TFhDZzdibzU1clB5YlVub1lkSnNuT0VBcElYa1VxS0N4Q0hSYU3SAbMBQVVfeXFMTmprRmtNWE9hSWw3MC1LUUw0YmNlXzFGeHVNRi14d2o2aWdfLUtWYlhvTXZTSXowZ3h0Mk9HWnVUX0FtNmJ5M1VGM3VlcUppNV9tV1lpdlVvNnpucTNuc0Q0ZTF0YjNTa1pwMnJNRUw3LTVxOW52c0o5aGFXc1lGZW9vZUpSdmhQX0IzeU83WHZQLUIyZkJtaklZajZHRTN5Nm1tZGdqTHV0Z2dRSXFhb2pvTWM?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOamtGa01YT2FJbDcwLUtRTDRiY2VfMUZ4dU1GLXh3ajZpZ18tS1ZiWG9NdlNJejBneHQyT0dadVRfQW02YnkzVUYzdWVxSmk1X21XWWl2VW82em5xM25zRDRlMXRiM1NrWnAyck1FTDctNXE5bnZzSjloYVdzWUZlb29lSlJ2aFBfQjN5TzdYdlAtQjJmQm1qSVlqNkdFM3k2bW1kZ2pMdXRnZ1FJcWFvam9NY9IBswFBVV95cUxOamtGa01YT2FJbDcwLUtRTDRiY2VfMUZ4dU1GLXh3ajZpZ18tS1ZiWG9NdlNJejBneHQyT0dadVRfQW02YnkzVUYzdWVxSmk1X21XWWl2VW82em5xM25zRDRlMXRiM1NrWnAyck1FTDctNXE5bnZzSjloYVdzWUZlb29lSlJ2aFBfQjN5TzdYdlAtQjJmQm1qSVlqNkdFM3k2bW1kZ2pMdXRnZ1FJcWFvam9NYw?oc=5",
      "source": "WAFB",
-     "published": "2026-12-02T20:28:00+00:00"
+     "published": "2026-12-02T20:32:05+00:00"
     }
    ],
-   "report_count": 5
-  },
-  {
-   "title": "Sechsjähriger zieht an seinem Geburtstag Pokémonkarte im Wert von 4.000 US-Dollar, Elternteil sagt: \"Sein Glück im Leben ist aufgebraucht\" - GamePro",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVRyWnE0M3o5cGg5bE5pS2QtVHJYdXprTDlLRl9fQ0dUUDg5Vmt5YzdPamRxdER0a3ZRdzc5VmFwd3NhNEtON1FsUnBqbUt4cDJMeEtER1JIQ3doeVpaQmlMVUtPd0RSdXJlTXZjT3ZYNlZkaVZ6TEJjdlhBRlNobHJqZVMxX1Z5RVIzQ284YzFmS2VNUm9kcUpqWjVSSlRibUdmTWpnUjVnS0U?oc=5",
-   "source": "GamePro",
-   "platform": "news",
-   "published": "2026-12-02T17:54:00+00:00",
-   "summary": "Sechsjähriger zieht an seinem Geburtstag Pokémonkarte im Wert von 4.000 US-Dollar, Elternteil sagt: \"Sein Glück im Leben ist aufgebraucht\" GamePro",
-   "author": "",
-   "category": "szene",
-   "region": "de",
-   "country": "",
-   "image": "",
-   "domain": "gamepro.de",
-   "logo": "",
-   "score": 1,
-   "matched": [
-    "news:de"
-   ],
-   "first_seen": "2026-12-03T08:23:39.562394+00:00",
-   "related": [],
-   "report_count": 1
+   "report_count": 4
   },
   {
    "title": "Markham stores selling Pokemon cards hit by brazen break-ins: ‘I thought it was a nightmare’ - Toronto Star",
@@ -798,7 +763,7 @@
    "region": "int",
    "country": "USA",
    "image": "",
-   "domain": "wnep.com",
+   "domain": "9news.com",
    "logo": "",
    "score": 3,
    "matched": [
@@ -809,9 +774,9 @@
    "first_seen": "2026-12-02T01:03:20.053684+00:00",
    "related": [
     {
-     "title": "UPS driver arrested for allegedly stealing $46,000 in Pokémon cards from Florida facility - WNEP",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOT1VWOUJMTnIyXzdLRnc4RGc5VkpVdHoxZDZLYkEyNkxKTXpwVFJTeVVGb0NjWUxEWWdZZVY5RWhMR2FaU2hDNlVwZTlRZC12SndOSU96TVZQTV9FTjNCM1hLMVcwLUhCOHRiMkIzekU5T2N5RHZCWkNKelZ2UUdTMHBqaVhFV1FsMGJQbDRrRm9HQ1d3aWVYY3NwRzFNQm9DMVRFZFctVzNkcEQ2RlZCc3BpcUxSU3lQOTY2cHpBQkxHSzUzeDItY0x0eFV4LV9nY1NlNTZGa0dSeE54OWZPRzlGZWNXR0xmTFk3cHpB?oc=5",
-     "source": "WNEP",
+     "title": "UPS driver arrested for allegedly stealing $46,000 in Pokémon cards from Florida facility - 9NEWS",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcGdiTXl1MGduWnVaeVoyWWZWZVo4c1lTUmJ2TVlwM0RabTZZQmdFNEJUOXE0SXdKYkN1Uy00MVVNbXpKMFJ3TVlCcE1NUE0yeTFNR0pkZGstWjItRlQxQ2tKZ0dlQzhPMkVxVGJoUmRfenV2UTgyZmdQcGxRUFhTNUtmQkg3UC16aGUxNTJIS05meHozSGNfcjJWNkg5dG9feUgyYktwbFMwbDlrMXNSYjZyallqbVFHRGJObEJ0cklEbE53WWdzRlUtWU1wVDgzVURPTjVKUmtqREE0bmpBTEtMdm1yUmM2Q3RkVmRPZw?oc=5",
+     "source": "9NEWS",
      "published": "2026-12-01T21:12:00+00:00"
     },
     {
@@ -913,13 +878,19 @@
      "published": "2026-12-01T18:05:00+00:00"
     },
     {
+     "title": "Florida UPS Worker Accused of Pokémon Card Theft Worth $46,000 - NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUldEaUFWcVl5NzJ3NV9MSUMycUdtbUp4NF91RkpDQVByT0duYm9xaEZKVGFXYjhBTGhhOHBrWURodVd1SzduZjlvS1hvYy13VFNVbXptZGFlRUhRMkh1TlNNRW1GUmN2V0VYTE9QOWQ4T2wyTktLZzloWWM3OWlVZTc2OVdFc3pQYjFFNGVRR1UxYzREazBteG8xNzQ5b0lydnBIeU1fak1rcnRHa0V2a1ZDOFN5TWVZMThCd3pzX1IxQQ?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-01T18:35:07+00:00"
+    },
+    {
      "title": "Florida UPS worker charged over $46,000 Pokémon card theft - Dosya Haber",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUVQxN2JZdTlad2ZNUkVkMnJ2UWd0bk9OV05SbFZKZk1QMGMweXRXWkxpYmt3WXVaLXUybHpnT0dYQ0dLb0dQblVKd1psYXdKMkpDYzE1SXpoQTdESW9TajhyQ096THhIYUEwLTBUUHMtMkpSbTdjeGNDUmJMY1phd0VqWjRNdDhyc0tJMUpHdnlPYkcycS15SW53anFUR2pXRHc?oc=5",
      "source": "Dosya Haber",
      "published": "2026-12-02T14:02:00+00:00"
     }
    ],
-   "report_count": 7
+   "report_count": 8
   },
   {
    "title": "The great Pokémon heist of '26...\nwww.wnep.com/mobile/artic...",
@@ -1020,12 +991,12 @@
    "report_count": 3
   },
   {
-   "title": "No Poké Ball needed: Florida UPS worker caught in alleged $48,000 Pokémon card theft - WCIV",
-   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQWklXdTVGaGlKNDdxYWd2TzMxaUdCM3cyM1V3U1cwRldQdUliWk9XM0JjbXNPRzdZUkI1dGUxS3NFQTA4cnZiMmpIUHNENUJ2RHp1eG5Wa2hDdm1GblhoS1gtV0RyM1h6clQxOC12Z2JWMW5pRWZGU3R3NEo5cklXUlhtR3ZyZWNUVVpOSGNyaWlJQXl5R2pPZ2FReW4tanEwMHl1bHd5aTczak5CXzlub0JFeVZXangwTTlMMjhUUFRPaGdac0VldHhfYkl1NXlZb0NaaEJDeU51Tm9rbU0wSWlqc2xnRUtRNEF6NmRKMzRGRllYZEVPTWRCYjgwUmk0blBhOGZUZWwtREVxQnlIN0l5S1hVMUExcm9ZbQ?oc=5",
-   "source": "WCIV",
+   "title": "No Poké Ball needed: Florida UPS worker caught in alleged $48,000 Pokémon card theft - 13WHAM-TV",
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOWFNNYTlISXZ3dFJjZ3haMFpEV0tTRTBOUjhrT1FEeFVkSVB0T3QtNHFJTzZPdDFzcnVzcVRRckRENVJ1Rm1NaTdiSnJONExVV0VFWUhSek9jU05xdlJNenBFdEpQOV8yei1YUERWUV9XS0RSWm9Va3ViQ1RrVlJnMFFOaG1MWFUzZmxqTVZsU3BfbVVPWlY2S3p2ZXZKWWItckxnbVlfVGpVLTdtRE1vWHVQbTMteEhMWmtQaWpyMWExTjFIZy12VXFVVFZGYkxuTlE1NGFDSlViOXk2WEVVcmlxUGo3RjU3VDFHWmN4VjVZTDFranBKY0tuSnBpQ3l3MEVTalZXNFJDdjZVZDhTQUtmTWxHM0VHWDh2NTJiTVBuVHF5OTRyQmZHM2lyVkFwR2E3MkdQMFhCdw?oc=5",
+   "source": "13WHAM-TV",
    "platform": "news",
    "published": "2026-12-01T21:31:27+00:00",
-   "summary": "No Poké Ball needed: Florida UPS worker caught in alleged $48,000 Pokémon card theft WCIV",
+   "summary": "No Poké Ball needed: Florida UPS worker caught in alleged $48,000 Pokémon card theft 13WHAM-TV",
    "author": "",
    "category": "einbruch",
    "region": "int",
@@ -1039,13 +1010,13 @@
     "pokémon",
     "theft"
    ],
-   "first_seen": "2026-12-01T15:04:00.687025+00:00",
+   "first_seen": "2026-12-02T13:03:20.964251+00:00",
    "related": [
     {
-     "title": "No Poké Ball needed: Florida UPS worker caught in alleged $48,000 Pokémon card theft - KFOX",
-     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPalFCenFBd0g0d3JNQVBRZ2E2amN1a1FmeHAtYjM2VXdHcERPZFZfeWhTdldfTm9qdUV5STQwN3QweVRLaWhSQ2djNUlQeWQ2b0xmTmVNcjVsZVJqWi1pZEZtSHZoSFpIcGlxeVNGS1M4VExkdXVXclJNN3BwdG5uSUVYM0cybVFIRWpuanplZjdSVzN2WkkxUFE5NERsRXJqazBwMGxIdnJ4bGlmVTItYWFvQm44NWVGb1ZUSGh6T1FkREtTMTMyaktxYXp4bXJSb1BnR2ZmV0RaZkF3ZTZ0dTZfWDNXOXFHdThrQXRPVDdrLUV1QTdrSjdsS2JKOFFBZk05LUlDQXA1Z2FoOFdVeURyRzlnY0ctQ3RNWDRPZHpGRWpQWTFtdDlCYkRld2htbE5pbnN3bTg2dw?oc=5",
-     "source": "KFOX",
-     "published": "2026-11-30T20:00:39+00:00"
+     "title": "No Poké Ball needed: Florida UPS worker caught in alleged $48,000 Pokémon card theft - WCIV",
+     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQWklXdTVGaGlKNDdxYWd2TzMxaUdCM3cyM1V3U1cwRldQdUliWk9XM0JjbXNPRzdZUkI1dGUxS3NFQTA4cnZiMmpIUHNENUJ2RHp1eG5Wa2hDdm1GblhoS1gtV0RyM1h6clQxOC12Z2JWMW5pRWZGU3R3NEo5cklXUlhtR3ZyZWNUVVpOSGNyaWlJQXl5R2pPZ2FReW4tanEwMHl1bHd5aTczak5CXzlub0JFeVZXangwTTlMMjhUUFRPaGdac0VldHhfYkl1NXlZb0NaaEJDeU51Tm9rbU0wSWlqc2xnRUtRNEF6NmRKMzRGRllYZEVPTWRCYjgwUmk0blBhOGZUZWwtREVxQnlIN0l5S1hVMUExcm9ZbQ?oc=5",
+     "source": "WCIV",
+     "published": "2026-11-30T19:48:13+00:00"
     },
     {
      "title": "No Poké Ball needed: Florida UPS worker caught in alleged $48,000 Pokémon card theft - WSYX",
@@ -1429,6 +1400,30 @@
    "report_count": 3
   },
   {
+   "title": "Florida man accused in Pokemon card heist; $46,000 in cards recovered - Treasure Coast News",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTmgwbDNYQnhhTFg3M3E3M0pOLWRlY1lVX2R5UHRQQ1dJMk9odmdoa19zUlVkNk56S2paaFd3RmxNanlWLWZsVkI5cGJFdDJURW9hYTZWU1QwNWY5QURCcUpUMl92MURFQV9oajBtcTNXc294YjZmQ293RHpsY3RJVGtlT2hKNm9uYS1wNXlnSzk5WXBIQnpOX1pzczYyeGw5cEZDZVdYUFctR3BUa2pBYlAzckpoNmdVQ3lrdkU5aExfelFLYktmQllpWVVERDRQd2hjbFRqcEZFdG8?oc=5",
+   "source": "Treasure Coast News",
+   "platform": "news",
+   "published": "2026-11-30T22:35:00+00:00",
+   "summary": "Florida man accused in Pokemon card heist; $46,000 in cards recovered Treasure Coast News",
+   "author": "",
+   "category": "einbruch",
+   "region": "int",
+   "country": "USA",
+   "image": "",
+   "domain": "treasurecoastnews.com",
+   "logo": "",
+   "score": 3,
+   "matched": [
+    "heist",
+    "pokemon",
+    "pokémon"
+   ],
+   "first_seen": "2026-12-01T17:03:41.665368+00:00",
+   "related": [],
+   "report_count": 1
+  },
+  {
    "title": "Police update on arrest in $45,000 Florida Pokemon card heist - Yahoo",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPelJHN0NJVlFaVDFfZnYzMloxa0tQQi1aOGJYNEJrSnlJZUNPOTIyWWh5dVpJS2NkRDlWdV9PVloyYXdWZkZlU1VKRFEzbTM0NktnMXNZRjBZdGVFdy03a3lucWxOZFg2Zll3WU1aQU5XbTlFU1hUeXBwRXF6eXJudFpBdw?oc=5",
    "source": "Yahoo",
@@ -1521,35 +1516,6 @@
    "report_count": 2
   },
   {
-   "title": "Pokémon-Karten: Netto verkauft „Prismatische Entwicklung“ Elite-Trainer-Box - Giga",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUHctUjRGUm9Qd19aY0F0THFTR1JVRVRwMGlaTGhYLW4tWVFON0lERWNwZktDVzYzTkVrTmdUbzJGVHBFX2VhVmZFWXF5RUVBNHp0NFlxQWdJWmFOSmZuZFJJZ3J4Y2lQQk9QZURiOEZUTHludUh4WG45Qk9HUEZBbU56SEdFLTl4d1ZRdzBBTTVHM1hMN0ZHNUU2QklYUC1lcHo3aHF5N0pVZG1QUFN0LV9WZTJNb2toYUpQbjRES0hDQ3M?oc=5",
-   "source": "Giga",
-   "platform": "news",
-   "published": "2026-11-30T10:48:00+00:00",
-   "summary": "Pokémon-Karten: Netto verkauft „Prismatische Entwicklung“ Elite-Trainer-Box Giga",
-   "author": "",
-   "category": "szene",
-   "region": "de",
-   "country": "",
-   "image": "",
-   "domain": "giga.de",
-   "logo": "",
-   "score": 1,
-   "matched": [
-    "news:de"
-   ],
-   "first_seen": "2026-10-06T17:00:00.211419+00:00",
-   "related": [
-    {
-     "title": "Pokémon-Karten: Netto hat 30-Jahre-Top-Trainer-Box auf Englisch im Angebot - Giga",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNUlCb08wV0RWX2xQU2RmVW5YdkZWbzJndVJwYXNfbnRKUEVmaS1mOS1fcmN3YzJuajNoQS00LU5Md0x3dDlWMTV4TVJPV1B3bWJxNzJuZmJBbHExU3NVVHAybDNydlBmRElHaWJBQUJQYllfYXBscjFPbnhVVFhjZnlNaWtRZDVpQWxrR1VVb1htRTByQ1gzZ0t6UDZMQVhXYzVYNW1rNlRfZXhLS0hablJraEYyTjg2TEliRTdFQ09SNTNhX2c?oc=5",
-     "source": "Giga",
-     "published": "2026-11-30T10:48:00+00:00"
-    }
-   ],
-   "report_count": 2
-  },
-  {
    "title": "the graded hyper rare artificial scarcity thing it making it really for people to argue this graded card scam is not horseshit",
    "url": "https://bsky.app/profile/ushijiminy.bsky.social/post/3n3iovhscg22s",
    "source": "@ushijiminy.bsky.social",
@@ -1604,24 +1570,55 @@
    "report_count": 2
   },
   {
-   "title": "Von Pokémon bis Riftbound: Mülheims erster Sammelkarten-Laden eröffnet in der City - WAZ",
+   "title": "GUT INVESTIERTE 200€ GEFUNDEN",
+   "url": "https://www.youtube.com/watch?v=h4kcz5OV2_s",
+   "source": "Serhasch",
+   "platform": "news",
+   "published": "2026-11-29T08:00:02+00:00",
+   "summary": "Pokémon 30 Jahre Ultra Premium Kollektion Opening Deutsch \n🔔 Abonniert für mehr Pokémon Karten Opening Videos! https://www.youtube.com/@Serhasch?sub_confirmation=1\n\n📸 *Folgt mir auf*\nInstagram https://www.instagram.com/serhaschlive/\nDiscord https://discord.com/invite/awNQ35YrS4\nTwitch https://www.tw",
+   "author": "",
+   "category": "einbruch",
+   "region": "int",
+   "country": "USA",
+   "image": "",
+   "domain": "fox32chicago.com",
+   "logo": "",
+   "score": 3,
+   "matched": [
+    "pokemon",
+    "pokémon",
+    "stolen"
+   ],
+   "first_seen": "2026-11-29T09:03:02.551250+00:00",
+   "related": [
+    {
+     "title": "Pokémon cards worth $6,700 stolen from Chicago shop just months after opening - FOX 32 Chicago",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV3JrTWJQOVRfeVltdEx4emhFOEJhdklCYzRkdDZYcDJrNFNST0lhVmZVTzdQejJOWTkyYjJLTVI4cTF6RE0tb3VkOXo3MmIwcG1jNFpKaFF3QWlJeF8wM2RTTFlXcVNiTlpib1FCeng0TUpqNmQzRzJab3lOX2l4WnBIcXhscXhvREY2QzEtZWxCNFJJZzlVX1ZvLWk4Sm1DVkVmY09RTkFqLWxpbnc?oc=5",
+     "source": "FOX 32 Chicago",
+     "published": "2026-11-20T08:00:00+00:00"
+    }
+   ],
+   "report_count": 2
+  },
+  {
+   "title": "Von Pokémon bis Riftbound: Mülheims erster Sammelkarten-Laden eröffnet in der City - WAZ | Westdeutsche Allgemeine Zeitung",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLU8xcC12XzgwSDNEbFRsT2VVR2FDcWswanB3R290U0pCN3RwM1JQYWZqRkJrckJmZmV1NklvdjF3LUJZZGZzcnN0Z1loMnBaVGQyNmZkcGVqTVpkTVZLUURwbkdvMzQ0aUtSSHdiUkgteUhPSWFQNWZwamRMaTRySHNNSjY2djA4T0cyZnlVYUN0M3JTT1RYSS14N3V6NVFSMnFKblA2TkRCc2FnLVdLRHhEdkc5ckU4cnczSXV6X2E3N09LME1lTg?oc=5",
-   "source": "WAZ",
+   "source": "WAZ | Westdeutsche Allgemeine Zeitung",
    "platform": "news",
    "published": "2026-11-28T14:00:38+00:00",
-   "summary": "Von Pokémon bis Riftbound: Mülheims erster Sammelkarten-Laden eröffnet in der City WAZ",
+   "summary": "Von Pokémon bis Riftbound: Mülheims erster Sammelkarten-Laden eröffnet in der City WAZ | Westdeutsche Allgemeine Zeitung",
    "author": "",
    "category": "szene",
    "region": "de",
    "country": "",
    "image": "",
-   "domain": "waz.de",
+   "domain": "wazwestdeutscheallgemeinezeitung.de",
    "logo": "",
    "score": 1,
    "matched": [
     "news:de"
    ],
-   "first_seen": "2026-12-01T09:04:11.551845+00:00",
+   "first_seen": "2026-11-28T17:01:37.719823+00:00",
    "related": [],
    "report_count": 1
   },
@@ -1645,6 +1642,28 @@
     "trading card"
    ],
    "first_seen": "2026-11-27T17:03:21.674381+00:00",
+   "related": [],
+   "report_count": 1
+  },
+  {
+   "title": "Pokémon-Karten: Netto hat Destined Rivals Elite-Trainer-Box auf Englisch im Angebot - Giga",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTHhFNGpyZ0t6LXVkTTQ1UHVuVWhxQ3ljU0dUZm12NnJHSDVTTGJfN0JhZmxobU9JSXR0YkFrUk16bG56b3E3V3dRb0xveVpZQUlkVnlNLVZFMXpKS1p1SFpGLWoyZVVrNVNXVy1mcHBjTHB5QVJCTGliZTZUQkdxSHhEX0ZLNEphRzVmYTRBNll0em1MeF9sRkF2WFY2SGdncF9qd3lPay1jY1B6RTJMd00wYTh6ZkhiaGpCb2cwNFdlNmk1N05DN2dYTEhzM0JxRmc?oc=5",
+   "source": "Giga",
+   "platform": "news",
+   "published": "2026-11-27T15:12:00+00:00",
+   "summary": "Pokémon-Karten: Netto hat Destined Rivals Elite-Trainer-Box auf Englisch im Angebot Giga",
+   "author": "",
+   "category": "szene",
+   "region": "de",
+   "country": "",
+   "image": "",
+   "domain": "giga.de",
+   "logo": "",
+   "score": 1,
+   "matched": [
+    "news:de"
+   ],
+   "first_seen": "2026-11-29T13:52:44.567468+00:00",
    "related": [],
    "report_count": 1
   },
@@ -1860,6 +1879,36 @@
    "report_count": 1
   },
   {
+   "title": "Panini Turns ‘GTA VI's’ In-Game Collectibles Into a Real Sports Trading Card Collection - Hypebeast",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa2laR00wQWVfQmpXZzhLUGl0UmRyaFRaU3RCb1kzMU1TZElXdVVWQy02V3JySW9HVmxwdm50TEdvdXc4dDROcklxZ0JtRkZiQzZsXzRwMWJjM01Ca2lsSDVKR19mNG9SQTRqV0lpQ3EzOGdPRlNlZWpWbjhnMGR0Q19KNUxzUzVRRHNIQWl4WDRWU1B4aVd3a1RPZWNBcnM1Z3R6RmlmdE5kQnM?oc=5",
+   "source": "Hypebeast",
+   "platform": "news",
+   "published": "2026-11-26T09:39:30+00:00",
+   "summary": "Panini Turns ‘GTA VI's’ In-Game Collectibles Into a Real Sports Trading Card Collection Hypebeast",
+   "author": "",
+   "category": "einbruch",
+   "region": "int",
+   "country": "",
+   "image": "",
+   "domain": "thetoybook.com",
+   "logo": "",
+   "score": 2,
+   "matched": [
+    "theft",
+    "trading card"
+   ],
+   "first_seen": "2026-12-02T09:03:11.661515+00:00",
+   "related": [
+    {
+     "title": "Panini Scores ‘Grand Theft Auto VI’ Trading Card Deal - The Toy Book",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DbFRWem5GY3NZWHlyUnlUWGtIcGE0RlZVRk5kNFoyXy05X1VDM0xvZklXTHF4NUpkUThET1JmbjZ6SU9aZ1NCVDFWUk82T2dkZm85MjlhdDhaQzlVQ0tJN1U3Y1JEeEFFeGJuWEdiWnc?oc=5",
+     "source": "The Toy Book",
+     "published": "2026-11-24T08:00:00+00:00"
+    }
+   ],
+   "report_count": 2
+  },
+  {
    "title": "2 Los Angeles area Pokémon card stores targeted by burglars, suspects in custody - CBS News",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeHhpeWx3NEluaDM3ckp3RDRLNzloQzVBdzc3SjBpSlhqVGYyZkNPNjZtdUF6OTdEWjJUUFNIM25oX0lzak1xMmtsZXliT3p5ZEFCWXgtRHpCZ1ZQWTRONVFjdFpQdHdvOVQ2bzhSYnphcU1tTzMtZ095dU1GZjZHNWZHMHNoQnJqSmRjb1JUWXlhRVlHOWxrb1Z3?oc=5",
    "source": "CBS News",
@@ -1906,28 +1955,6 @@
     "theft"
    ],
    "first_seen": "2026-11-25T19:04:00.142317+00:00",
-   "related": [],
-   "report_count": 1
-  },
-  {
-   "title": "Pokémon Booster Pack Simulator: Gratis Booster öffnen - shattered.io",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KeHoyTGxrQVYwWTNBMG9UQ2NCeU5PTHFpbnVwWU1WdGtEUW1vX1M4WDdWQ3JiUjdTSzNDTUlxb0tIMFFpSHhwSWtBVkdBQ2hzcEp1Um00SVZaNjhZU3VhaGJ4cUVrcVpGVFNHU0liRXpERFE?oc=5",
-   "source": "shattered.io",
-   "platform": "news",
-   "published": "2026-11-25T11:34:31+00:00",
-   "summary": "Pokémon Booster Pack Simulator: Gratis Booster öffnen shattered.io",
-   "author": "",
-   "category": "szene",
-   "region": "de",
-   "country": "",
-   "image": "",
-   "domain": "shattered.io",
-   "logo": "",
-   "score": 1,
-   "matched": [
-    "news:de"
-   ],
-   "first_seen": "2026-11-26T11:09:09.840882+00:00",
    "related": [],
    "report_count": 1
   },
@@ -2008,59 +2035,6 @@
    "report_count": 1
   },
   {
-   "title": "Panini Scores ‘Grand Theft Auto VI’ Trading Card Deal - The Toy Book",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DbFRWem5GY3NZWHlyUnlUWGtIcGE0RlZVRk5kNFoyXy05X1VDM0xvZklXTHF4NUpkUThET1JmbjZ6SU9aZ1NCVDFWUk82T2dkZm85MjlhdDhaQzlVQ0tJN1U3Y1JEeEFFeGJuWEdiWnc?oc=5",
-   "source": "The Toy Book",
-   "platform": "news",
-   "published": "2026-11-24T08:00:00+00:00",
-   "summary": "Panini Scores ‘Grand Theft Auto VI’ Trading Card Deal The Toy Book",
-   "author": "",
-   "category": "einbruch",
-   "region": "int",
-   "country": "",
-   "image": "",
-   "domain": "thetoybook.com",
-   "logo": "",
-   "score": 2,
-   "matched": [
-    "theft",
-    "trading card"
-   ],
-   "first_seen": "2026-11-27T17:03:21.674880+00:00",
-   "related": [],
-   "report_count": 1
-  },
-  {
-   "title": "Notes: Mantle SGC 7 Tops $1 Million; Panini's New Deal; KAT Expands Breaking Biz; ECHL Charity Auction - Sports Collectors Daily",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcThuMTFZaHhvcldZNkw2MGtJZlRHVzVoZ3EzdDhpSTVkSGw1NUU3UWV0SWdrNzd3blBaR2h2bTMyUWJDNmNlNUlOeTRCMkdfOEFfTy1pN3FkSDBxOEhndmVOYURPMzZ2Tkd3R2Z5SWs2cVdNd0tNTkNPVW1oMS15TzlzZHpPYXNiUlV5RU1uWGNJX2hzS2JEd2JsMVZGZlBsZEtoZ3FOdUlsNklRV0gxWm1SM2JMVUV1cHpnRElpZFBNVzZKOVNQWldpaE1teHoy?oc=5",
-   "source": "Sports Collectors Daily",
-   "platform": "news",
-   "published": "2026-11-23T08:00:00+00:00",
-   "summary": "Notes: Mantle SGC 7 Tops $1 Million; Panini's New Deal; KAT Expands Breaking Biz; ECHL Charity Auction Sports Collectors Daily",
-   "author": "",
-   "category": "behoerden",
-   "region": "int",
-   "country": "USA",
-   "image": "",
-   "domain": "capcitynews.com",
-   "logo": "",
-   "score": 2,
-   "matched": [
-    "arrested",
-    "card store"
-   ],
-   "first_seen": "2026-11-25T01:03:26.359266+00:00",
-   "related": [
-    {
-     "title": "Florida man arrested for reportedly breaking into sports card store, stealing $9K worth of cards - Cap City News",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNU1rM1RjTnk1LTF2dEtLSnBRNEQ5V3hsVDhxTUJBYUtiTjJISnlUNlBMeENRQ1J1WUl2VnlDVHdCZEsyREtKMmx5S1FoNEUydVg4VkFLYUJzSHVnN2xsdUJuYjY1a2VpSkhOQVBKOHRlc0hXLU5kTFVYVGhmSy1FSGZYSzZPTTZMQlFiaWZvVEk4V0wyQlBaY21MQmlBV3BFMHZCVUFualFPN25UZWxzLXVMODdxT3BLVEdzUThpWWlLcjRyTWRGTVlPcExDZw?oc=5",
-     "source": "Cap City News",
-     "published": "2026-11-10T08:00:00+00:00"
-    }
-   ],
-   "report_count": 2
-  },
-  {
    "title": "Trading card shop loses £6k stock after break-in - Yahoo",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONGZoenpneTh0SFZCZC03d2pLUGkzb21zVEhianRBNXVWeWN2OGlLS0dfT2JmUFR5M2Y3bmVlZ3VHcnRybGJHTXFEN2t1M3RFNWZfTVVxVXNGcTM5a1RQTXdGLWhxMnctSUhIOVZsbUJhVi1SSE94TG1UNE43VEo0YVJfbWZrVkJkMjlv?oc=5",
    "source": "Yahoo",
@@ -2086,35 +2060,6 @@
      "title": "Trading card shop loses £6k stock after break-in - BBC",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FR1hSYk1GekwtYXlxa1IwelNiaUd2ZXhEQVJkLU1Xc0NVcXF1RGstNTBFaWUtRnhjbjRITF9rcWNsWDhCRHZadXFmWWhpTnhrWVRqRFFtV0Vkb2M?oc=5",
      "source": "BBC",
-     "published": "2026-11-22T08:00:00+00:00"
-    }
-   ],
-   "report_count": 2
-  },
-  {
-   "title": "Anderswo bis zu 430 Euro: Pokémon-Ultra-Premium-Kollektionen mit 30 Boostern bei Amazon zum Normalpreis - PC Games (DE)",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQW5vdXR1OGVFT2xFblBrOGxXQV9hcWtpdHFIWEhqTENNTUJpVk42cFkzSUpNS1R4SmlXbmVIUGoyVFMzVWpzY25iSk9TeEZESU11eERRYnV0TmlmdE9JOF8xdXNUNE9RandCaXotVnhJX09udXRWcE5xX1BEVnJBTFRJeXlJQkV5S3l1RTJBeWNnNnQzeTNpSEx5a09xcTNu?oc=5",
-   "source": "PC Games (DE)",
-   "platform": "news",
-   "published": "2026-11-22T08:00:00+00:00",
-   "summary": "Anderswo bis zu 430 Euro: Pokémon-Ultra-Premium-Kollektionen mit 30 Boostern bei Amazon zum Normalpreis PC Games (DE)",
-   "author": "",
-   "category": "szene",
-   "region": "de",
-   "country": "",
-   "image": "",
-   "domain": "pcgamesde.de",
-   "logo": "",
-   "score": 1,
-   "matched": [
-    "news:de"
-   ],
-   "first_seen": "2026-11-21T15:03:22.757940+00:00",
-   "related": [
-    {
-     "title": "30 Jahre Pokémon: Ultra-Premium-Kollektionen Tag und Nacht zur UVP – anderswo über 400 Euro - PCGH",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQLTMzdlJEVnFsMkZMRkpZa0MzVGlNcDdhazlSVld5VkM2TjdtNWt4QzNGb0lDTXFoeF9hczcxT1IxTTVRLTZDaFBORzE5TklTNjM5bjJSd2NoMFpzUjNJMVpqbkIydlhfZW9LenVfU0ozbmZuQTJPbzN0RmVpWVltQU1YaFRzVnVKN3VORTVMV2lmMTZHRXBMbzVZU2l1dnpKaHlwS2cydmxGeWxobTB3UkF3amRyQWQxaGxValFaVDJUd21hcXRrbU4wNmFqekc4QlFFTTNIaw?oc=5",
-     "source": "PCGH",
      "published": "2026-11-22T08:00:00+00:00"
     }
    ],
@@ -2279,33 +2224,27 @@
      "published": "2026-11-19T08:00:00+00:00"
     },
     {
-     "title": "Pokémon TCG: Neue Erweiterung Flinke Fäuste bringt erstmals Mega-Entwicklung-Z ins Spiel - IGN Deutschland",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNc2xSRGhnVWhCV1hjZnJjcFhndGZtMUxYQUlkWWZ4ckRtVVZCWDlNOC1JOHEzc2VwbkxkdXFZaVQzbW56bWlEX2VvbHNtdkhtU0JNSjNnempvUnNhNVFqQ1R2ZXMtbHVPWll0anJtZTNrRWNqVlg5Szl0cDVaTmg2MWN6LXlNbzBzTnBmX2h1MmhPYU1ER2JGRmk3V0F6QUJUVVRSYno3bGdPNHE3RlJsaG1DZmZPZjhReFBqdmYwRGJDdzE3d0o2MFVrQU9DMVVIRlM1MVpR?oc=5",
-     "source": "IGN Deutschland",
-     "published": "2026-11-19T08:00:00+00:00"
-    },
-    {
-     "title": "Sammelkartenspiel-Erweiterung „Mega-Entwicklung – Flinke Fäuste“ vorgestellt - Bisafans.de",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMEtaU3ludVBXOGVtU0ZQRzlwZ194Ti14dVN2c2RFbUo1QXN4WlZUNU1YRk9vQXBRYUxMSFd5V2VKNmlkMjdYRXNLRDBHWlItcnJ4TzVwWnRWRHJYVVMxOVlWZnBVQjRWU01OQjBDOV82eEtvVlM3QkhBU1pWNFlXVlp2NUZnYU16OUtvVjVXR2REelR0VzdBSEFOMG1kS05IYWowZ1F0eFQzMTNmRmtpZ3g4SlhLMEduQUtOUFdaODhSOFBQRW14VFFZNzU?oc=5",
-     "source": "Bisafans.de",
-     "published": "2026-11-19T08:00:00+00:00"
-    },
-    {
      "title": "Die Pokémon-Sammelkartenspiel-Erweiterung Mega-Entwicklung – Flinke Fäuste erscheint am 6. Februar 2027 - Pokemon.com",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcDBuMHAweThTbmszcmlEcUg5VUpkMldUV043a2JPZjZpekVKVHoyVEtTZGliaklZZGRWYlFVUlRkYXZ2aTE2S19aZVdYMC1RMEhOOHl1X3JiS3J5T2V5ZGpIdUxkTDNNMjNKV0ttajVjeHJJUFdjQ3B3ZmYzLTQ0dEMzWE5UWjBTWWVwNjNCTXV3UnBTN2llRFRrTlV3a0d2cE9nejdGTEpqblkyVTBQN0xJeTF4VTlYZTRCbHBabGJFZU1rMDJsZ1RiekpaQQ?oc=5",
      "source": "Pokemon.com",
      "published": "2026-11-19T14:18:55+00:00"
+    },
+    {
+     "title": "Die Illustrationen der Pokémon-Sammelkartenspiel-Erweiterung Mega-Entwicklung – Delta-Herrschaft - Pokemon.com",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWVFVZFBFVEEtSk0zX2RpTVo4TWRZbGF4ODVSNzFiNmlaX3I5Y1V2bl8wTkZJalVpOTlnVTNJS0lUcHk2Y2NMNmdwd2lHZ0hZVW1VVFF4dGxwZjRxc0F6OFlBU2h6ZjV5enJHb3YzMmFxVWJGQ0wxTDJlM3Y1UkFHLUZRaVNYd0d5ZUZ6UWlLcjZNRjI3ZHFhYS1TZEVXVUVRa1BoT0FoM0ZMbVVwRmd6bE02UkxLSUhaQkFGbXEtekVYU1NLSnBnZ0V3?oc=5",
+     "source": "Pokemon.com",
+     "published": "2026-11-20T08:00:00+00:00"
     }
    ],
-   "report_count": 5
+   "report_count": 4
   },
   {
-   "title": "Pokémon cards worth $6,700 stolen from Chicago shop just months after opening - FOX 32 Chicago",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV3JrTWJQOVRfeVltdEx4emhFOEJhdklCYzRkdDZYcDJrNFNST0lhVmZVTzdQejJOWTkyYjJLTVI4cTF6RE0tb3VkOXo3MmIwcG1jNFpKaFF3QWlJeF8wM2RTTFlXcVNiTlpib1FCeng0TUpqNmQzRzJab3lOX2l4WnBIcXhscXhvREY2QzEtZWxCNFJJZzlVX1ZvLWk4Sm1DVkVmY09RTkFqLWxpbnc?oc=5",
+   "title": "Video shows $6,700 Pokémon card theft at Chicago shop - FOX 32 Chicago",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NdlllV1dMTExDcU1jYjVLaWZ3NUhYQllHOTFpWDczQnFEOGc2enRUVW5hZ0VzLWM1NC1kRDRDMkQ5OHpCZzJER0VDNWFMRDlRSkdva2M5d3hBbndxdXRFVzh6Y2MxZ9IBa0FVX3lxTE0waFZCYlNJbG1xYV8yRnQ5dGlfdkhtNkhxNzFNQUlUeV9IaVJ6VE9rLXZTRjlLYzBSQ2VfRTAzbndzRVhrVlFDcTNtRmFtaGV4Y2hwamdaUklqbU9YM1BLUDh1ZFZFaVg5NjNj?oc=5",
    "source": "FOX 32 Chicago",
    "platform": "news",
    "published": "2026-11-20T08:00:00+00:00",
-   "summary": "Pokémon cards worth $6,700 stolen from Chicago shop just months after opening FOX 32 Chicago",
+   "summary": "Video shows $6,700 Pokémon card theft at Chicago shop FOX 32 Chicago",
    "author": "",
    "category": "einbruch",
    "region": "int",
@@ -2317,100 +2256,11 @@
    "matched": [
     "pokemon",
     "pokémon",
-    "stolen"
+    "theft"
    ],
-   "first_seen": "2026-11-22T09:03:50.389178+00:00",
-   "related": [
-    {
-     "title": "Video shows $6,700 Pokémon card theft at Chicago shop - FOX 32 Chicago",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NdlllV1dMTExDcU1jYjVLaWZ3NUhYQllHOTFpWDczQnFEOGc2enRUVW5hZ0VzLWM1NC1kRDRDMkQ5OHpCZzJER0VDNWFMRDlRSkdva2M5d3hBbndxdXRFVzh6Y2MxZ9IBa0FVX3lxTE0waFZCYlNJbG1xYV8yRnQ5dGlfdkhtNkhxNzFNQUlUeV9IaVJ6VE9rLXZTRjlLYzBSQ2VfRTAzbndzRVhrVlFDcTNtRmFtaGV4Y2hwamdaUklqbU9YM1BLUDh1ZFZFaVg5NjNj?oc=5",
-     "source": "FOX 32 Chicago",
-     "published": "2026-11-20T08:00:00+00:00"
-    }
-   ],
-   "report_count": 2
-  },
-  {
-   "title": "Man charged after allegedly posing as Walmart delivery driver to steal Pokemon cards - Dexerto",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbFc0cmJmQm54eVNpbzlLaFA5b3RFVmJjZHhIelRxc09BZkh2NWhnZWFIT1BNV0hoRktreHhzU2NoWUFTbnBQUm1QbzhtbUJRWmh6dWlvVzNqRkZtLXNraWZJeWU2R0tsRVVUNDZOaWdCTlp4TTIyUFd0UmVlTWxvTFJ5czFDOTJhczZKWVNseEVqeFFRN0hIMkJVSTBQSE5GdFhFMmF4em45THlabWxDb0VjYlVPU3BGOHIxRXliQVBYSzQ?oc=5",
-   "source": "Dexerto",
-   "platform": "news",
-   "published": "2026-11-20T08:00:00+00:00",
-   "summary": "Man charged after allegedly posing as Walmart delivery driver to steal Pokemon cards Dexerto",
-   "author": "",
-   "category": "behoerden",
-   "region": "int",
-   "country": "",
-   "image": "",
-   "domain": "dexerto.com",
-   "logo": "",
-   "score": 3,
-   "matched": [
-    "charged",
-    "pokemon",
-    "pokémon"
-   ],
-   "first_seen": "2026-11-20T17:03:40.347140+00:00",
+   "first_seen": "2026-12-03T08:23:39.564788+00:00",
    "related": [],
    "report_count": 1
-  },
-  {
-   "title": "Die Erweiterung Mega-Entwicklung – Delta-Herrschaft des Pokémon-Sammelkartenspiels erscheint am 6. November 2026 - Pokemon.com",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR0RWRVBIVzAzSW1ma2g3ck8yMUs5S3NSTUYyQU1MZXFFVTBsSWcwakJvM0drU2JoS2xMbUp6S3k1TFR1ZkNGQWY0aklwYjMtdUVvZ3UzaUFDZDB5LWs1SDdEWWdXY2dJeW4weGNBNW53dzl6R3d0emNIeHd1QURLNEcwQmdzR21mdElHR0tuR3dtYWxXdEpSUFJVUlYwYVFibHBXdzg0dVhBZmZoelNEWk1sVnBZSENUb05rb0tPWmZZbzNrZm5PQ0xGV1NzY0lFdnZFVkFQeEE?oc=5",
-   "source": "Pokemon.com",
-   "platform": "news",
-   "published": "2026-11-20T08:00:00+00:00",
-   "summary": "Die Erweiterung Mega-Entwicklung – Delta-Herrschaft des Pokémon-Sammelkartenspiels erscheint am 6. November 2026 Pokemon.com",
-   "author": "",
-   "category": "szene",
-   "region": "de",
-   "country": "",
-   "image": "",
-   "domain": "pokemon.com",
-   "logo": "",
-   "score": 1,
-   "matched": [
-    "news:de"
-   ],
-   "first_seen": "2026-08-20T14:03:23.367514+00:00",
-   "related": [
-    {
-     "title": "Die Illustrationen der Pokémon-Sammelkartenspiel-Erweiterung Mega-Entwicklung – Delta-Herrschaft - Pokemon.com",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWVFVZFBFVEEtSk0zX2RpTVo4TWRZbGF4ODVSNzFiNmlaX3I5Y1V2bl8wTkZJalVpOTlnVTNJS0lUcHk2Y2NMNmdwd2lHZ0hZVW1VVFF4dGxwZjRxc0F6OFlBU2h6ZjV5enJHb3YzMmFxVWJGQ0wxTDJlM3Y1UkFHLUZRaVNYd0d5ZUZ6UWlLcjZNRjI3ZHFhYS1TZEVXVUVRa1BoT0FoM0ZMbVVwRmd6bE02UkxLSUhaQkFGbXEtekVYU1NLSnBnZ0V3?oc=5",
-     "source": "Pokemon.com",
-     "published": "2026-11-20T08:00:00+00:00"
-    }
-   ],
-   "report_count": 2
-  },
-  {
-   "title": "Boosterpacks zu „Mega-Entwicklung – Delta-Herrschaft“ per Twitch Drops für Pokémon-Sammelkartenspiel-Live erhältlich - Bisafans.de",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZS0wWFBZdFZGSG9VYk1KSmJ2Y3RiTVNOUENWSUE0Q2c1VGlZeUxYUndja0ZNWnJod09pU2dWMm9xX285R2k0Z3FCYy00SHRQOGJiNjNlS0ZvM3EzOVg5NnAwcHhPYkRsZTBOa0FNV1dhZVpOa2JiSkxGX0hEcWUwYWhJTjJGN2NfZ0NKN2NKVktCYk1qdG9MdVN4U2FZN1F1M2IyY1JnVGNhV2RfUkl4M3piSjRrdnl4Z21xZ0Z3d05qdDhtdEVCU2NUWUFJM3VGbEpIaGNtd3VtSGtNWHc?oc=5",
-   "source": "Bisafans.de",
-   "platform": "news",
-   "published": "2026-11-20T08:00:00+00:00",
-   "summary": "Boosterpacks zu „Mega-Entwicklung – Delta-Herrschaft“ per Twitch Drops für Pokémon-Sammelkartenspiel-Live erhältlich Bisafans.de",
-   "author": "",
-   "category": "szene",
-   "region": "de",
-   "country": "",
-   "image": "",
-   "domain": "bisafans.de",
-   "logo": "",
-   "score": 1,
-   "matched": [
-    "news:de"
-   ],
-   "first_seen": "2026-11-20T19:04:08.892330+00:00",
-   "related": [
-    {
-     "title": "Promopacks aus Serie C in Pokémon-Sammelkartenspiel-Pocket erhältlich - Bisafans.de",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZS1jWkY0b01RVjc4eXBDc3g3WGdtQ2Q5endTTTZWMUh6VjJiUzdFNjJtdGRIbVhSdUUzSjNzRmhIdG15M2U3R1VfdDVUWGpSSlRYQk1DLVJVWDB3MzI1QVQzVjY4X2lIVGRwTTJvemRKYmNZQktQVjVQMXJ3NUtfRlpYd0RyYXN0NWVybDZNbEdJUHVobEtBR3R5Q3haeEJOMng2RjFmOVBHdmF0dF9lWHZCRVV0ZWlyUFlaU3I5TG9LdHBVTGZEU01SSEVEQkE?oc=5",
-     "source": "Bisafans.de",
-     "published": "2026-11-18T08:00:00+00:00"
-    }
-   ],
-   "report_count": 2
   },
   {
    "title": "Chicago crime: 4 Pokémon cards worth $10,000 stolen from Old Skool TCG trading card shop near Lawndale, Milwaukee Avenue - ABC7 Chicago",
@@ -2529,6 +2379,41 @@
    "report_count": 2
   },
   {
+   "title": "Pokémon TCG: Neue Erweiterung Flinke Fäuste bringt erstmals Mega-Entwicklung-Z ins Spiel - IGN Deutschland",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNc2xSRGhnVWhCV1hjZnJjcFhndGZtMUxYQUlkWWZ4ckRtVVZCWDlNOC1JOHEzc2VwbkxkdXFZaVQzbW56bWlEX2VvbHNtdkhtU0JNSjNnempvUnNhNVFqQ1R2ZXMtbHVPWll0anJtZTNrRWNqVlg5Szl0cDVaTmg2MWN6LXlNbzBzTnBmX2h1MmhPYU1ER2JGRmk3V0F6QUJUVVRSYno3bGdPNHE3RlJsaG1DZmZPZjhReFBqdmYwRGJDdzE3d0o2MFVrQU9DMVVIRlM1MVpR?oc=5",
+   "source": "IGN Deutschland",
+   "platform": "news",
+   "published": "2026-11-19T08:00:00+00:00",
+   "summary": "Pokémon TCG: Neue Erweiterung Flinke Fäuste bringt erstmals Mega-Entwicklung-Z ins Spiel IGN Deutschland",
+   "author": "",
+   "category": "szene",
+   "region": "de",
+   "country": "",
+   "image": "",
+   "domain": "igndeutschland.de",
+   "logo": "",
+   "score": 1,
+   "matched": [
+    "news:de"
+   ],
+   "first_seen": "2026-11-19T19:03:29.494903+00:00",
+   "related": [
+    {
+     "title": "Flinke Fäuste bringt eine besondere Premiere für Pokémon-Sammelkartenspiel-Fans - TopTechNews",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdVRlNXNZU1daT3FkMmdXU3VCaVV0NWJuR3YxSGM2MU9iV2pMT2dDeWJlWUtjRXFVX2xNU3JVcVFyaW9UcU5sVmtDbkFGRTNScGpVY0dadVphZkJEc1J5MzB2QlV1VTdfYTllV1BKaDdQWDFQazM2bDNycUZyU1FBUXdJLWFVdTBPN19HQlhZMkU4MXZELVRqczZMREczOEM3NzBDLXhodW85TWFxeWZNX2wtWlJERjB6cGtvaA?oc=5",
+     "source": "TopTechNews",
+     "published": "2026-11-19T08:00:00+00:00"
+    },
+    {
+     "title": "Sammelkartenspiel-Erweiterung „Mega-Entwicklung – Flinke Fäuste“ vorgestellt - Bisafans.de",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMEtaU3ludVBXOGVtU0ZQRzlwZ194Ti14dVN2c2RFbUo1QXN4WlZUNU1YRk9vQXBRYUxMSFd5V2VKNmlkMjdYRXNLRDBHWlItcnJ4TzVwWnRWRHJYVVMxOVlWZnBVQjRWU01OQjBDOV82eEtvVlM3QkhBU1pWNFlXVlp2NUZnYU16OUtvVjVXR2REelR0VzdBSEFOMG1kS05IYWowZ1F0eFQzMTNmRmtpZ3g4SlhLMEduQUtOUFdaODhSOFBQRW14VFFZNzU?oc=5",
+     "source": "Bisafans.de",
+     "published": "2026-11-19T08:00:00+00:00"
+    }
+   ],
+   "report_count": 3
+  },
+  {
    "title": "Die Fäuste fliegen: Pokémon aus \"Mega Dimension\" debütieren in neuer Erweiterung - jpgames.de",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa3J0QzVTTnBKOXhTZFZUTVlJQTROMnV3X0ZFWEp6RzRJYUY4U0E4T1prVHFWQ0t6X0xuX3RuMlR4SExMT1I0alVkYXM0UWtaYktIazd3UUNPYW5QWTE2al9oczZDNTNmbVh1N1FpcEtWeUNXMEUtdDVzdWh4NnZfSVlIYjVzQkRIbkl5TnB3U3AzN3pvd1Jkc3dOWmJST3Nzejg0QXFlZGF3cjA?oc=5",
    "source": "jpgames.de",
@@ -2579,6 +2464,28 @@
     }
    ],
    "report_count": 2
+  },
+  {
+   "title": "Promopacks aus Serie C in Pokémon-Sammelkartenspiel-Pocket erhältlich - Bisafans.de",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZS1jWkY0b01RVjc4eXBDc3g3WGdtQ2Q5endTTTZWMUh6VjJiUzdFNjJtdGRIbVhSdUUzSjNzRmhIdG15M2U3R1VfdDVUWGpSSlRYQk1DLVJVWDB3MzI1QVQzVjY4X2lIVGRwTTJvemRKYmNZQktQVjVQMXJ3NUtfRlpYd0RyYXN0NWVybDZNbEdJUHVobEtBR3R5Q3haeEJOMng2RjFmOVBHdmF0dF9lWHZCRVV0ZWlyUFlaU3I5TG9LdHBVTGZEU01SSEVEQkE?oc=5",
+   "source": "Bisafans.de",
+   "platform": "news",
+   "published": "2026-11-18T08:00:00+00:00",
+   "summary": "Promopacks aus Serie C in Pokémon-Sammelkartenspiel-Pocket erhältlich Bisafans.de",
+   "author": "",
+   "category": "szene",
+   "region": "de",
+   "country": "",
+   "image": "",
+   "domain": "bisafans.de",
+   "logo": "",
+   "score": 1,
+   "matched": [
+    "news:de"
+   ],
+   "first_seen": "2026-11-18T09:03:08.553871+00:00",
+   "related": [],
+   "report_count": 1
   },
   {
    "title": "Surveillance video captures Burlington Pokémon card shop break-in; 2 men charged - WRAL",
@@ -2804,28 +2711,47 @@
    "published": "2026-11-17T08:00:00+00:00",
    "summary": "Six men charged over high-value Pokémon card heist after warehouse wall drilled Yorkshire Post",
    "author": "",
-   "category": "behoerden",
+   "category": "einbruch",
    "region": "int",
    "country": "",
    "image": "",
-   "domain": "telegraphandargus.com",
+   "domain": "yorkshirepost.com",
    "logo": "",
-   "score": 3,
+   "score": 4,
    "matched": [
     "charged",
+    "heist",
     "pokemon",
     "pokémon"
    ],
    "first_seen": "2026-11-17T15:03:27.216861+00:00",
-   "related": [
-    {
-     "title": "6 men charged with stealing 26 boxes of high-value Pokémon cards from warehouse - Telegraph and Argus",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR3o0Q3FhODh3c05RTWhucUF2UjB0WWJOTXZKWXkta3A2blphLWVwLUItNDlfTnFyRHZNeVo5bi1leGpSUjVmczZFYlhYMzBBRnRPSFBNX0t6UVBiZlotWFV5TDNhX1k2dXk0TjdUN3lEa2tYNWpibm9hWUZVTVhnNnJ2d21MYkdtc0VYSi1WeEVPMldmQjRCNGt1NG95U2g2?oc=5",
-     "source": "Telegraph and Argus",
-     "published": "2026-11-17T08:00:00+00:00"
-    }
+   "related": [],
+   "report_count": 1
+  },
+  {
+   "title": "Man Charged Over Pokémon Card Theft at Melbourne Depot - Mirage News",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XM3gySEtxZFlQcUtibWFBb1VhRGxDRUp2VkpyNGVLZUMxaVVLU1JEVG02YWFzSHhyVGZGcVBWV2xFVk91YWRmSlh5TmpYOFlydXVTQzJQM1ZiRXV3Z2ducjd4VWF2WkhqYTIxWXBFSWx3ZXhRa21FMUZVanc5azg?oc=5",
+   "source": "Mirage News",
+   "platform": "news",
+   "published": "2026-11-17T08:00:00+00:00",
+   "summary": "Man Charged Over Pokémon Card Theft at Melbourne Depot Mirage News",
+   "author": "",
+   "category": "einbruch",
+   "region": "int",
+   "country": "Australien",
+   "image": "",
+   "domain": "miragenews.com",
+   "logo": "",
+   "score": 4,
+   "matched": [
+    "charged",
+    "pokemon",
+    "pokémon",
+    "theft"
    ],
-   "report_count": 2
+   "first_seen": "2026-11-21T03:19:56.714417+00:00",
+   "related": [],
+   "report_count": 1
   },
   {
    "title": "Attraktive Beute - Pokémon-Karten zunehmend im Visier der Mafia - Kronen Zeitung",
@@ -2898,12 +2824,12 @@
    "report_count": 1
   },
   {
-   "title": "Collectible Pokémon cards worth more than 130,000 euros were stolen in Denmark\n\nhttps://www.byteseu.com/2525548/\n\nDanish police are investigating a robbery at a store in northern C",
-   "url": "https://bsky.app/profile/byteseu.bsky.social/post/3n2gabdwvb52x",
-   "source": "@byteseu.bsky.social",
+   "title": "A sledgehammer, threats, and 130,000 euros in loot: Pokémon cards were stolen in Denmark - LIGA.net",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWHV1N3lCQVdocXB2RFRucjAzM21OMDEzQjlLUU9pWlVzNFlUQ0J1LUNPOXZwczhYbVVwNXc0Mi1VVWFxVDZoaW83YllDWTJwWlRmd056cVBKRFJha1lpb3NSQnpXWXVzZFRaZ04tX2lIUHkwOERsQXhxc1pFdkJpOWlZRThhdms0eGZGbFczSFk5OHBaSmhUTVVSVERMTVBmS3kzTHBvdXF2ZzdYMnQwNTF5YnIzZFB4bEZ4SW9GVlbSAcYBQVVfeXFMTVVzcEZBMVI1cHhfQVkxcXpwR1pXdHdFSEdJQ2NIeVQwT2hRMlc4bmZzSmhmR2xxanFuckRnX2FwWVkwNlExTHQ5dm5zMTRUY0Vvb0hacVA1OWdCZFZmeEcxSlhtd2pVamJBTmVVYnhvZVh5dHlzdlpuN3BRWW0wNWpxWmlDZFFFYXhaYlVxTFBiR1FMY1BURi1uZU9iVm5vT1BhdEZKRERkdEtxMk9rT0p0elZlNTZjdTluMGNYSmFRREJTSjRn?oc=5",
+   "source": "LIGA.net",
    "platform": "news",
    "published": "2026-11-17T07:56:44+00:00",
-   "summary": "Collectible Pokémon cards worth more than 130,000 euros were stolen in Denmark\n\nhttps://www.byteseu.com/2525548/\n\nDanish police are investigating a robbery at a store in northern Copenhagen that sells Pokémon cards. Unidentified, masked suspects stole collectibles worth more than 130,000 euros.   …",
+   "summary": "A sledgehammer, threats, and 130,000 euros in loot: Pokémon cards were stolen in Denmark LIGA.net",
    "author": "",
    "category": "einbruch",
    "region": "int",
@@ -2917,12 +2843,12 @@
     "pokémon",
     "stolen"
    ],
-   "first_seen": "2026-11-16T11:03:21.800167+00:00",
+   "first_seen": "2026-11-16T15:03:29.149351+00:00",
    "related": [
     {
-     "title": "A sledgehammer, threats, and 130,000 euros in loot: Pokémon cards were stolen in Denmark - LIGA.net",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWHV1N3lCQVdocXB2RFRucjAzM21OMDEzQjlLUU9pWlVzNFlUQ0J1LUNPOXZwczhYbVVwNXc0Mi1VVWFxVDZoaW83YllDWTJwWlRmd056cVBKRFJha1lpb3NSQnpXWXVzZFRaZ04tX2lIUHkwOERsQXhxc1pFdkJpOWlZRThhdms0eGZGbFczSFk5OHBaSmhUTVVSVERMTVBmS3kzTHBvdXF2ZzdYMnQwNTF5YnIzZFB4bEZ4SW9GVlbSAcYBQVVfeXFMTVVzcEZBMVI1cHhfQVkxcXpwR1pXdHdFSEdJQ2NIeVQwT2hRMlc4bmZzSmhmR2xxanFuckRnX2FwWVkwNlExTHQ5dm5zMTRUY0Vvb0hacVA1OWdCZFZmeEcxSlhtd2pVamJBTmVVYnhvZVh5dHlzdlpuN3BRWW0wNWpxWmlDZFFFYXhaYlVxTFBiR1FMY1BURi1uZU9iVm5vT1BhdEZKRERkdEtxMk9rT0p0elZlNTZjdTluMGNYSmFRREJTSjRn?oc=5",
-     "source": "LIGA.net",
+     "title": "Collectible Pokémon cards worth more than 130,000 euros were stolen in Denmark - UA.NEWS",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV09UZTlndkVuelozWDhLRXFHSm1OREZyM2lhejB2eGNNc3RWcXhVUWc2T1pYbnFybDRpc0twdHJFSHVlTGpPRS01SElMQ2pkc0RxQmdzVWlSTHBjb1dqeUhmOWR5VU5PU1RuUHhKaXhpenZtcm9OMkhEeWswWVVwNkJGYjk4djkyalotZUs0OWc5djlsbE1PMFRVUQ?oc=5",
+     "source": "UA.NEWS",
      "published": "2026-11-16T08:00:00+00:00"
     },
     {
@@ -2930,6 +2856,44 @@
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CSVEwcVB2aG5VcUdBZ0duX3dHMVRNdDJjUDlvaS1JTnhmUFo3R0tsQUVEQjhRZkRHcVNQT2o2am4wMTMybG1CZThpaGw0akdKazZvRWxWdnBLMEpZbnfSAVxBVV95cUxPVDl2OHVmTEhpcUs0UDBHa2hBRmtlUi1uZEpNMWgxLWh4RWJuX0w5NHVQNDd5b0N1bGJOeU1POHBWWXFDcjNUWUlMRG83a09vRTFkOHJZWURUVjJ6cw?oc=5",
      "source": "Modern Ghana",
      "published": "2026-11-17T07:56:44+00:00"
+    }
+   ],
+   "report_count": 3
+  },
+  {
+   "title": "Collectible Pokémon cards worth more than 130,000 euros were stolen in Denmark\n\nhttps://www.byteseu.com/2525548/\n\nDanish police are investigating a robbery at a store in northern C",
+   "url": "https://bsky.app/profile/byteseu.bsky.social/post/3n2gabdwvb52x",
+   "source": "@byteseu.bsky.social",
+   "platform": "news",
+   "published": "2026-11-16T09:39:38+00:00",
+   "summary": "Collectible Pokémon cards worth more than 130,000 euros were stolen in Denmark\n\nhttps://www.byteseu.com/2525548/\n\nDanish police are investigating a robbery at a store in northern Copenhagen that sells Pokémon cards. Unidentified, masked suspects stole collectibles worth more than 130,000 euros.   …",
+   "author": "",
+   "category": "einbruch",
+   "region": "int",
+   "country": "",
+   "image": "",
+   "domain": "hromadske.com",
+   "logo": "",
+   "score": 4,
+   "matched": [
+    "heist",
+    "pokemon",
+    "pokémon",
+    "trading card"
+   ],
+   "first_seen": "2026-11-16T11:03:21.800167+00:00",
+   "related": [
+    {
+     "title": "Pokémon heist: Masked robbers steal €130,000 in trading cards from Danish store - Hromadske",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGduOWl3Tk16MlA5aVMxVXFiWEFWWGg2VUMwaktBSHAySXhoaTRxQmFoRXRaNzV2WDJCX1JZdFlKUEZ1bU4zU2ZyX09JcVhoY1ZhWWRVSXNOOW01eEtOTFhoUFlNNDMyZ3RBUW5yeUY5aUQwSkZoOW5nbE5WRGlja2hOUTRtU3gzdlpTektBWlN3QThnX09CdEJZUlFVemxxd1FsU1Bsc2NQRkZlX3FjWDFwazIxcGJLTEHSAb8BQVVfeXFMTmR1aUFKRkttYUJPY2RHdWlId3g1MWZPdjBad3Ewd1NqaTZsNThJaF9vX3lfb1czQ1lPdldTWm92bU8tRkx5ekFueDE0Qk9KbUV2VGY5Rmw1VzVPaGFEWnJXX2hRbkl0TnNpeW94QUhjZkdhTzc3dEJORmVRUEUxUjhVcDdfZm9RZDlnY1Z5RVZDRWxPZTZFUFBmVGlwYUVYbzIwS0NuRzB2aWhsZVdBVHVDVHE4eTBKMEF0UGNDVU0?oc=5",
+     "source": "Hromadske",
+     "published": "2026-11-16T08:00:00+00:00"
+    },
+    {
+     "title": "Pokémon cards worth one million Danish kroner stolen in Lyngby store - IceNews - Daily News",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdEtrM2g0THd1MUhXSWhLZV9GNk9tYzBZTGc2QU9Uc2k4WjRPb0J1bm9FUDNOT3lIUjRlaTNEZC13Z3BNNlc2eHMwNnZHaGgtMTl3bkxqalNiaFJUT1Q4UXFia2Z3VTdxanY2NGE4em1zeWZpbTl6dDliWDVDSGNETUVNYTh3NHdSZ1Z5T1k0bUlqQkR6alNPNEtWZEpIQXRY?oc=5",
+     "source": "IceNews - Daily News",
+     "published": "2026-11-16T08:00:00+00:00"
     }
    ],
    "report_count": 3
@@ -3095,26 +3059,26 @@
    "report_count": 1
   },
   {
-   "title": "Pokémon cards worth one million Danish kroner stolen in Lyngby store - IceNews - Daily News",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdEtrM2g0THd1MUhXSWhLZV9GNk9tYzBZTGc2QU9Uc2k4WjRPb0J1bm9FUDNOT3lIUjRlaTNEZC13Z3BNNlc2eHMwNnZHaGgtMTl3bkxqalNiaFJUT1Q4UXFia2Z3VTdxanY2NGE4em1zeWZpbTl6dDliWDVDSGNETUVNYTh3NHdSZ1Z5T1k0bUlqQkR6alNPNEtWZEpIQXRY?oc=5",
-   "source": "IceNews - Daily News",
+   "title": "A group of thieves stole Pokémon cards worth over 130,000 euros from a store in Copenhagen - Informat.ro",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLV9oS0hvNmNjZkw0d09zbW9CZXU1U2k5cDROTDR5OVJCMXlaWm93RWNiWDI2bUFjaUtGX3NyY1dkU2ZFemZJbGdkWlFrS05GZzBOMGZEMG9wbGNjcFhZTHRTTEVKbXJRa0hIR1dTMnI3a0s5OGZMOEVUZGJ4Q21ONXBqYW9DU0RjelVIM2k3MnZXbzZpbEh6V2xUN3pLYzBJRVBfeVlYNDRSeUpDSVdYYlJPR0lkWHF3Snc?oc=5",
+   "source": "Informat.ro",
    "platform": "news",
    "published": "2026-11-16T08:00:00+00:00",
-   "summary": "Pokémon cards worth one million Danish kroner stolen in Lyngby store IceNews - Daily News",
+   "summary": "A group of thieves stole Pokémon cards worth over 130,000 euros from a store in Copenhagen Informat.ro",
    "author": "",
-   "category": "einbruch",
-   "region": "int",
+   "category": "szene",
+   "region": "de",
    "country": "",
    "image": "",
-   "domain": "icenews-dailynews.com",
+   "domain": "informat.ro",
    "logo": "",
    "score": 3,
    "matched": [
+    "format",
     "pokemon",
-    "pokémon",
-    "stolen"
+    "pokémon"
    ],
-   "first_seen": "2026-12-02T15:04:00.151316+00:00",
+   "first_seen": "2026-12-04T13:03:10.611031+00:00",
    "related": [],
    "report_count": 1
   },
@@ -3484,21 +3448,26 @@
    "published": "2026-11-11T08:00:00+00:00",
    "summary": "Notes: Airport Card Shop; Burglary Suspect Nabbed; Cards and Veteran's Day; Miz-Cam Cy Young Cards; Blackhawks Celebrate 100 Years Sports Collectors Daily",
    "author": "",
-   "category": "einbruch",
-   "region": "int",
+   "category": "szene",
+   "region": "de",
    "country": "",
    "image": "",
-   "domain": "sportscollectorsdaily.com",
+   "domain": "pcgameshardware.de",
    "logo": "",
-   "score": 7,
+   "score": 1,
    "matched": [
-    "burglar",
-    "burglary",
-    "card shop"
+    "news:de"
    ],
    "first_seen": "2026-11-12T09:03:33.670735+00:00",
-   "related": [],
-   "report_count": 1
+   "related": [
+    {
+     "title": "30 Jahre Pokémon: Mew- und Mewtu-Figuren-Kollektionen für 36,99 Euro – anderswo über 100 Euro - PC Games Hardware",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQTRQdDd3QjNXMXF4Y1pZeEN6MWNGZm5PLXFhMkI4dkYweFQta1dVTmtBZnpBcmstcEZjSmoxdkxOaUc4b0gwZlVWcjVDYmhWVVJDeEp1RmFQRVExd3ZaOFBmNngtQ3piaEpOc19nTndJT3hFMW1iVVFWcXJpOGNucmNBanMyemEyRGU3TUdMTkVVbDg5bkFMbHNmdWU2TkhlOVlPRW5MZWF3SUN5QXNJVHZLU2RZQzlNUV9ndzZnRXhKbXhuNWRBbEJ3aWNHWlE5cWdnSmNEd3JHNXhS?oc=5",
+     "source": "PC Games Hardware",
+     "published": "2026-11-06T08:00:00+00:00"
+    }
+   ],
+   "report_count": 2
   },
   {
    "title": "Kenosha County Eye Releases New Details In $310,000 Twin Lakes Pokémon Card Burglary: Five Men Charged, Three Still Wanted, One Released On Bond; Fired Store Manager Accused Of Additional Thefts - Kenosha County Eye",
@@ -3532,30 +3501,6 @@
    "report_count": 2
   },
   {
-   "title": "Former USPS workers charged, sentenced in alleged USPS trading card theft scheme - WTHR",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUkI0ZzRqRlg4cFZaVk9PV1FjVVdGcnU2dHhxczFvUXJlbTBoSnpULU5zU2FUZnFXa3BELW9nQkttMlBkWWlnTzVBc21ZSENxSHBDZTcwUElrdVVIY0I3OWljSU9ZaGRweHFaMjdWbDJyODhXdEp6MnI0b3ZKcFBpTzdHLTIzNmYwYm1yYXdvM2lYWDJxUTFELXFrS3EwREt2Y1ZVUS05M21ZVWh3QXZjZklnS3M3RVlfd181eU1HTUxaUUMwSTQ3czE2TTgzRXZOemJmWmEzOTRhQ2pVTHlFdEVHTWVrM3M?oc=5",
-   "source": "WTHR",
-   "platform": "news",
-   "published": "2026-11-11T08:00:00+00:00",
-   "summary": "Former USPS workers charged, sentenced in alleged USPS trading card theft scheme WTHR",
-   "author": "",
-   "category": "einbruch",
-   "region": "int",
-   "country": "",
-   "image": "",
-   "domain": "wthr.com",
-   "logo": "",
-   "score": 3,
-   "matched": [
-    "charged",
-    "theft",
-    "trading card"
-   ],
-   "first_seen": "2026-11-11T23:03:09.400897+00:00",
-   "related": [],
-   "report_count": 1
-  },
-  {
    "title": "Two men, aged 51 and 39, arrested after Pokémon cards and cash found in 'intelligence-led' raids - Manchester Evening News",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYXF0bWQ3S2pqMEtSd0prMl9kMEFBalNQclN1SjhhdXd2WlhCYXk1NmJDTURPU1ZTeGVzVUdtamtMcm0wWlcwb2w3dng0c1BMYWJTaWRmNXBOQ3BtN3VrQUs0T3p3XzB0OVNXMkZuM25JWUE5UGQ4UFh5WWNuOXl4Zl9ZaklEczVxWl9HRVR2aFR0c0Z6OXZSVkw2OE9ZOGFCUVhnQVB5SDjSAa4BQVVfeXFMTkFHcVRiV2dvajhWN2NjWVY5RFVEb24zZXcwUFgzczNOZGRwN0hGTHRzX3RuZU5NOFhSMWpab3V6QzR4OGRZYlJrbWVCOGF4dkplenhzdHVxNm1mRFFITlZCRFpIZmhqdldXc2Q3cDlEZkcwR3hRLTJIdzBCelo4QzdvdlYtLWx2bU02dlJCSENMSWxBNUhJN1RrYzJEZUFaMHBQRkN5amNVd21aRmJn?oc=5",
    "source": "Manchester Evening News",
@@ -3580,6 +3525,30 @@
    "report_count": 1
   },
   {
+   "title": "Former USPS workers charged, sentenced in alleged USPS trading card theft scheme - WTHR",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUkI0ZzRqRlg4cFZaVk9PV1FjVVdGcnU2dHhxczFvUXJlbTBoSnpULU5zU2FUZnFXa3BELW9nQkttMlBkWWlnTzVBc21ZSENxSHBDZTcwUElrdVVIY0I3OWljSU9ZaGRweHFaMjdWbDJyODhXdEp6MnI0b3ZKcFBpTzdHLTIzNmYwYm1yYXdvM2lYWDJxUTFELXFrS3EwREt2Y1ZVUS05M21ZVWh3QXZjZklnS3M3RVlfd181eU1HTUxaUUMwSTQ3czE2TTgzRXZOemJmWmEzOTRhQ2pVTHlFdEVHTWVrM3M?oc=5",
+   "source": "WTHR",
+   "platform": "news",
+   "published": "2026-11-11T08:00:00+00:00",
+   "summary": "Former USPS workers charged, sentenced in alleged USPS trading card theft scheme WTHR",
+   "author": "",
+   "category": "einbruch",
+   "region": "int",
+   "country": "",
+   "image": "",
+   "domain": "wthr.com",
+   "logo": "",
+   "score": 3,
+   "matched": [
+    "charged",
+    "theft",
+    "trading card"
+   ],
+   "first_seen": "2026-11-11T23:03:09.400897+00:00",
+   "related": [],
+   "report_count": 1
+  },
+  {
    "title": "Pokémon-Karten statt Aktienfonds? Warum Sammelkarten als Geldanlage boomen - Esquire",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM1pHa3A1M29WTDUtaE0xbzZ5UmlUakUwSlE5eTByRlFzbnJaUFlQblJiQm1IXzEtdkZpaXdvd0JhWnJLZ2hiMHhMNnkxanNxdEVOWEREUWlHNUxwSUtJQ0ZGUWtsZXBSUlQtOFdqVHlnUm12TDhWRkxXTHNPa2VYR3pSZU42dmNoT0w2S2Q3NWxhalNuZEFaNVQ2U2RJY3pYUW1ocGVyMkFvb0tCRGk0?oc=5",
    "source": "Esquire",
@@ -3598,28 +3567,6 @@
     "news:de"
    ],
    "first_seen": "2026-11-11T09:03:15.346928+00:00",
-   "related": [],
-   "report_count": 1
-  },
-  {
-   "title": "Pokémon-Kartenblase könnte platzen: Vermögensberater warnt vor einem starken Preisverfall - jpgames.de",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLWx1djFoVjEyQzFja2M0bTRRcGcwVl9kRFZsOGRlMVB5ZE1LRE0zbzh5Z2xYaWhyU2RNOWhITUh5eUo3Q2lPMTcwQ1M2Sml5b3RpMEVKTlI4SFU5MHBDZGc2MUZIRTRlak5DZENCd1EwZU1BaVhWakdjcFZNQzU4b0YyM3Q4Q2FUQlhDRzVDeC04T21mcnpRQ1M4WE1iTHR6Vjh2RXdHeXQ3ODlTeDZLV3owdkdHOXptWFE?oc=5",
-   "source": "jpgames.de",
-   "platform": "news",
-   "published": "2026-11-11T08:00:00+00:00",
-   "summary": "Pokémon-Kartenblase könnte platzen: Vermögensberater warnt vor einem starken Preisverfall jpgames.de",
-   "author": "",
-   "category": "szene",
-   "region": "de",
-   "country": "",
-   "image": "",
-   "domain": "jpgames.de",
-   "logo": "",
-   "score": 1,
-   "matched": [
-    "news:de"
-   ],
-   "first_seen": "2026-11-12T03:03:14.578174+00:00",
    "related": [],
    "report_count": 1
   },
@@ -3649,6 +3596,32 @@
    "report_count": 1
   },
   {
+   "title": "Pokemon collectibles stolen from trading card shops - KSAT",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbU9BeEdvYU9IX3JCMWFBc0JzSi1pUmNKY0dBYUlCandnWng1RUJ6SllpNjFJQkpNVm1vVVRJLXVVeXBBOTM4a2ZPVzhIb0lGSDdrQnp5aFkwaXIwN3ZtZVBVMUtiQmUtZFlvWGZUazFSVVBNTVZ0bXJJejNYN29sRVNtUTdMTjhZTEFkbXlFLVVsaElOTzhWTy1CZw?oc=5",
+   "source": "KSAT",
+   "platform": "news",
+   "published": "2026-11-10T08:00:00+00:00",
+   "summary": "Pokemon collectibles stolen from trading card shops KSAT",
+   "author": "",
+   "category": "einbruch",
+   "region": "int",
+   "country": "",
+   "image": "",
+   "domain": "ksat.com",
+   "logo": "",
+   "score": 5,
+   "matched": [
+    "card shop",
+    "pokemon",
+    "pokémon",
+    "stolen",
+    "trading card"
+   ],
+   "first_seen": "2026-11-10T12:49:52.065501+00:00",
+   "related": [],
+   "report_count": 1
+  },
+  {
    "title": "Florida woman arrested after targeting ex’s Pokemon cards because he wasn’t giving her attention - Dexerto",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbDV0VjJMMkUwY1ZJYVRROHk2WlVBbHZCWHZvY1dTcjZ3YjUwVnhTczN3QnRGWmxNeGNVYzJzTlJadTFCUldBNHY3cDF6TDAyYjVHSktPQTVFSXg1Nm1GdUxpMVFxYnVrcXRKd2ltYjhXVmEwWDU5elF0dVh2LWJVLXNIUlRCV3plNzFtcEpSVERtdk5aZ2hmb1YtZ3hvd3hxZEVCcll3ZTFkMmxkSVYyWGdaM3U1dU8zUjdER285U1RNZ1duUHpXRzFrblhRLTdU?oc=5",
    "source": "Dexerto",
@@ -3669,6 +3642,29 @@
     "pokémon"
    ],
    "first_seen": "2026-11-10T20:56:59.223592+00:00",
+   "related": [],
+   "report_count": 1
+  },
+  {
+   "title": "Florida man arrested for reportedly breaking into sports card store, stealing $9K worth of cards - Cap City News",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNU1rM1RjTnk1LTF2dEtLSnBRNEQ5V3hsVDhxTUJBYUtiTjJISnlUNlBMeENRQ1J1WUl2VnlDVHdCZEsyREtKMmx5S1FoNEUydVg4VkFLYUJzSHVnN2xsdUJuYjY1a2VpSkhOQVBKOHRlc0hXLU5kTFVYVGhmSy1FSGZYSzZPTTZMQlFiaWZvVEk4V0wyQlBaY21MQmlBV3BFMHZCVUFualFPN25UZWxzLXVMODdxT3BLVEdzUThpWWlLcjRyTWRGTVlPcExDZw?oc=5",
+   "source": "Cap City News",
+   "platform": "news",
+   "published": "2026-11-10T08:00:00+00:00",
+   "summary": "Florida man arrested for reportedly breaking into sports card store, stealing $9K worth of cards Cap City News",
+   "author": "",
+   "category": "behoerden",
+   "region": "int",
+   "country": "USA",
+   "image": "",
+   "domain": "capcitynews.com",
+   "logo": "",
+   "score": 2,
+   "matched": [
+    "arrested",
+    "card store"
+   ],
+   "first_seen": "2026-11-20T01:03:34.804834+00:00",
    "related": [],
    "report_count": 1
   },
@@ -3737,37 +3733,6 @@
    "first_seen": "2026-11-14T02:46:38.060488+00:00",
    "related": [],
    "report_count": 1
-  },
-  {
-   "title": "Man attempts break-in at trading card shop - Post and Courier",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSG9oXzAzZkd3MEEwN2FQMVhOSnpwSmk0WjYxWU5qanhhY2RjZG1LRXFocDJGc1ctVEo4MExPdGJrb2R1Nm5WcERjVy1ZS2pDaklVOE9EWlJNSW1xOHY0dEtIbEJuTy1IS1NZd0pnZUN3eER0R1g4ZW1XLWdKelJQaDhmV1hta1NIVmV4SlM3c1pOdmtneXE5LXRkU0FHLVhVZndOWlZVS0owVEZDaWZjWmVuWXliWFlSWVBMVXI1SXoxeFBuZjVmOW5TN3p0YzBFcV9zWk54bzh2dw?oc=5",
-   "source": "Post and Courier",
-   "platform": "news",
-   "published": "2026-11-09T08:00:00+00:00",
-   "summary": "Man attempts break-in at trading card shop Post and Courier",
-   "author": "",
-   "category": "einbruch",
-   "region": "int",
-   "country": "",
-   "image": "",
-   "domain": "postandcourier.com",
-   "logo": "",
-   "score": 6,
-   "matched": [
-    "break-in",
-    "card shop",
-    "trading card"
-   ],
-   "first_seen": "2026-11-04T22:18:48.924883+00:00",
-   "related": [
-    {
-     "title": "Bellevue game store employee stops attempted robbery of $45,000 in trading cards - WSMV",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOXzJtV2E4NWl2U05FV1hKOEFsODJGQ2ttWlNEdkttMzhmTlRjVklHOXg0b0FCRkJhb00yazY1UWpjZER3SWVCVlRfRWNReVJaRnY0WDdYNE9hRjhUMFZOZDZLT1lXNTVJYXhjZHZlYmF5aXM1Y3c3UHNydFp6V2RSM2RtUFR1VDVEMDV2ekMwMmdzTFlXRWMxWFNCVWpfWldISGE2YV9EQy0?oc=5",
-     "source": "WSMV",
-     "published": "2026-11-09T08:00:00+00:00"
-    }
-   ],
-   "report_count": 2
   },
   {
    "title": "Investigation underway after Pokemon cards and vapes stolen in knifepoint Lea robbery - Blog Preston",
@@ -3846,28 +3811,34 @@
    "report_count": 1
   },
   {
-   "title": "2 men arrested after LEGO and Pokémon cards stolen in Hamilton - CTV News",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkRtOTdydGdTQy1YaUhTZklFX3BkTGwwbnVOLU1keERIdmhIQ1ZzaEtiMXJxVjVMY0tqYVhfOFUtTmszc3lNZjUzRV9wLUZIaUVrU3Z4UHM4OTAxaTl3N3c3YlhEUHlldXhHOWpoOWZGZmF3VmRpbVpCMkFaZE9mdzh1MUx2TGg4Wl9EcVYwaXRWXzg4YmFHOW1POVZaSzlkZjZoM3NQTTlTM25zMjdjWQ?oc=5",
-   "source": "CTV News",
+   "title": "LEGO, Pokémon cards and a rifle: Two arrested after series of Hamilton area thefts - The Spec",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaWY1VnJqYWd6VE9DRE53ZkphOHFMSGFWeU5lRVF5amlfdzZvTHV6SWFRbHpXbDM4LXU2Ym5NTkF3OGJpbTJYcnhSWFVNMUY4S0xISVEtMzktY3NkLWpaZUNnZHpLbGYtS1VySVZtSERTNkZYaE5iT2JUNTBxMHdUWmRqZDRCaERyLWtJSUc4ajdSNXJFcXNpSzhELTBHd0phOTh4VXRPUXZvMDFaaHQ3TzdMVjBqMEFRS0ZWeTA5VEMtS1ExVlFsUncyTGhidnZuRTF0dVVQRQ?oc=5",
+   "source": "The Spec",
    "platform": "news",
    "published": "2026-11-09T08:00:00+00:00",
-   "summary": "2 men arrested after LEGO and Pokémon cards stolen in Hamilton CTV News",
+   "summary": "LEGO, Pokémon cards and a rifle: Two arrested after series of Hamilton area thefts The Spec",
    "author": "",
    "category": "einbruch",
    "region": "int",
    "country": "",
    "image": "",
-   "domain": "ctvnews.com",
+   "domain": "thespec.com",
    "logo": "",
    "score": 4,
    "matched": [
     "arrested",
     "pokemon",
     "pokémon",
-    "stolen"
+    "theft"
    ],
-   "first_seen": "2026-11-09T19:03:17.239616+00:00",
+   "first_seen": "2026-11-10T01:03:04.543903+00:00",
    "related": [
+    {
+     "title": "2 men arrested after LEGO and Pokémon cards stolen in Hamilton - CTV News",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkRtOTdydGdTQy1YaUhTZklFX3BkTGwwbnVOLU1keERIdmhIQ1ZzaEtiMXJxVjVMY0tqYVhfOFUtTmszc3lNZjUzRV9wLUZIaUVrU3Z4UHM4OTAxaTl3N3c3YlhEUHlldXhHOWpoOWZGZmF3VmRpbVpCMkFaZE9mdzh1MUx2TGg4Wl9EcVYwaXRWXzg4YmFHOW1POVZaSzlkZjZoM3NQTTlTM25zMjdjWQ?oc=5",
+     "source": "CTV News",
+     "published": "2026-11-09T08:00:00+00:00"
+    },
     {
      "title": "2 men arrested after LEGO and Pokémon cards stolen in Hamilton - CP24",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS2RmZmFzWV9IUmxLZlhPX0lKbndhSVJkWWR6Uy12VjRmV3hkWFl4V1hUVHNtbDVzQmo3NTgzY0x4dVJ5bGYwTFZwSERPMEdSb0QtcmE2UnBvY1BmR1BIZnZNUjFTUFJ5UVNQMFhzLW01bzEtZHVkZ2MteVBGTWxvSXRGRXhZM3hOQ3RQXzF4Q3Z4ckJTZ2xYSkEzRl9kVjQ0MGJN?oc=5",
@@ -3875,7 +3846,7 @@
      "published": "2026-11-09T08:00:00+00:00"
     }
    ],
-   "report_count": 2
+   "report_count": 3
   },
   {
    "title": "Father Arrested After Leaving Sleeping 6-Year-Old Daughter in Line for Pokémon Cards - IGN",
@@ -3954,6 +3925,75 @@
    "report_count": 1
   },
   {
+   "title": "Die erfolgreichsten Gacha-Games im Oktober: Naruto im Höhenflug – Pokémon kehrt zurück - jpgames.de",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2NLb201bkljeExhWF9MTHJZdWlHNU8xRmJsLS0xd1F5b3lSWlh2bUQ4SmY2UXNZYnppaXFKU25GUnc5X0EwMTIxNTFJVnVGbkM5SUhfVjFhdmZBbjVxSC1IRTNyNHpSNXpCdzdTbWdMS1lyOW9vMHNfbmU1MkNqUWdpcXBmYXJaNDlBdC1HRE1xY1lmVnZVS0N2MHBCc0JwRFJ3SzRzQkp0RDJFWHFzOUh4Yw?oc=5",
+   "source": "jpgames.de",
+   "platform": "news",
+   "published": "2026-11-09T08:00:00+00:00",
+   "summary": "Die erfolgreichsten Gacha-Games im Oktober: Naruto im Höhenflug – Pokémon kehrt zurück jpgames.de",
+   "author": "",
+   "category": "szene",
+   "region": "de",
+   "country": "",
+   "image": "",
+   "domain": "jpgames.de",
+   "logo": "",
+   "score": 1,
+   "matched": [
+    "news:de"
+   ],
+   "first_seen": "2026-12-04T09:03:27.559111+00:00",
+   "related": [],
+   "report_count": 1
+  },
+  {
+   "title": "Die Erweiterung Mega-Entwicklung – Delta Herrschaft des Pokémon-Sammelkartenspiels ist jetzt erhältlich - Pokemon.com",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaGdGTlNDZTc2M0cwQWI3Q0FEUXV6UDloWEdtX3Q4bWtDT3JiOVVmRXZLM3Z4QkxDdlJ2QlFtOHNMM3c4cldXZGdiVW5oa2UwQkZhS2s4aUNIRFlvTElJVlJKQ1NKQkttZGZINHJ0OHlKU0dwYVFBMFVTVkp2aVh3NlUydEplbWFzbjh5ODk0TlNrdVpQZlJRblNtUGtydUQ1N3NQNHBwRkx2OHZFTGg4aFF3YWJ0U3IzMFJJUHNQU3dtNTYzd0dnclNHNFQyYUE?oc=5",
+   "source": "Pokemon.com",
+   "platform": "news",
+   "published": "2026-11-09T05:51:14+00:00",
+   "summary": "Die Erweiterung Mega-Entwicklung – Delta Herrschaft des Pokémon-Sammelkartenspiels ist jetzt erhältlich Pokemon.com",
+   "author": "",
+   "category": "szene",
+   "region": "de",
+   "country": "",
+   "image": "",
+   "domain": "gamepro.de",
+   "logo": "",
+   "score": 1,
+   "matched": [
+    "news:de"
+   ],
+   "first_seen": "2026-11-13T13:03:42.798188+00:00",
+   "related": [
+    {
+     "title": "Ab morgen bei Kaufland: Neue Pokémon TCG Booster \"Mega-Entwicklung Delta Herrschaft\" für 4,99 Euro - GamePro",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTDQxcHhXX3FKVXQ3VlVnd3hpV0hIeExYYU9xMWhQTm5FT1dLb2lpSC1RZXpZY2VKVFNLNWxmV2xOeWhmblA0WS1XQ2hGejM3YnVia3NHanh3dVF6QlBMZDdsdHJXT3h4VWJfXzdMVUtIdkVoMTI3c3llRG5VeDF0ZlVnSQ?oc=5",
+     "source": "GamePro",
+     "published": "2026-11-05T08:00:00+00:00"
+    },
+    {
+     "title": "Sammelkartenspiel-Erweiterung „Mega-Entwicklung – Delta-Herrschaft“ ab heute erhältlich - Bisafans.de",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxON0h2Mk4xX0xJaGFCZ3hKU2h3cDAydmFxOTJ6XzMzdFlXcFNtdHNUT3NiRHVVUHk3X3BrUEF1Z3JSX1Y1UWVySXJyeFJoOTIwcjNOdFMzZjBOdUlUN0g1V19VcWhaT1k2dFN0ODgtU3QzeUpfNnRWZzFUUk9zZnI0ZXlBSVU0bWFGYU9CWkFTV29kN3lGenFEUzl0YS1kaThYWGEyWElKUDZieWxNNDNYREQwM2tTVllMMkxwcjcwZ1QwQW5nRWNTc1lSVFdNOFIxUkExV0RnQQ?oc=5",
+     "source": "Bisafans.de",
+     "published": "2026-11-06T08:00:00+00:00"
+    },
+    {
+     "title": "Mega-Entwicklung – Delta-Herrschaft - Pokemon.com",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQWNlclZINVRfbmsxMnZBREUxZk8zVU1xSERoTS1mYWc1SHZhcy1tY2NlM19rRVk0WWRJYjFKcHRWdE00dDNpSkM1WG5FU0dfWUdUdG4zRW5NdE5sbjUxSll5TWNvWnE0bGtPSS1rYlBUUlZYZjZsNjVJYkZ2VGotNndlODhSeHB6R2VQdUo5Zw?oc=5",
+     "source": "Pokemon.com",
+     "published": "2026-11-06T08:00:00+00:00"
+    },
+    {
+     "title": "Pokémon-TCG Mega-Entwicklung – Delta-Herrschaft erhältlich - Beyond Pixels",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa1g0MElvSGxqSVc5T08yZ0EtLUFoRnY1enVmekpqZFhySzM4aVJxQmtkYkotNWZBLUFhVlRPbDc4VDVQeWFiMElwSjl3cFBCWm5iQ043aDVERG9RemJZT2lUdERJdDZyMDBQYzVBYXNTNVFpVS1ZT3FHSlhwVFRWQWZoNklWU3pqUER2Vjd0QQ?oc=5",
+     "source": "Beyond Pixels",
+     "published": "2026-11-09T05:51:14+00:00"
+    }
+   ],
+   "report_count": 5
+  },
+  {
    "title": "Co-owner of popular tea and card trading shop says $5K in items were during recent burglary - kens5.com",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMzVWZVhzYlBzTklLWXgwSzRmQzBNRmh0Vm5CZkhpSXY5LTVpSEl0dHRBT0dBMzNhODBuSjlPd3hRZEVUZlBuNTNwZ2dFZl9HbGllUE43RjhzVnRsdkFUMXFVTTNQcU1YWTRsenpySXFlNUVObVVYRFRjS1RTcjdoNW5mdDhZU2NHZ1NNVldQS2ZmT0c2bFZ0N2tjRzB0ZFdjMVZBbWJqZVZkOHQyN0JZdjQxcnlpbTJmV05DUXA2QTFheS1mR19OcjFJQ25MVHJIZjlsdHhVbVZJanN5dDMxLWo0Mmp4akN3RDRwa0diN19WVFllMU5UMnJLV290MEk?oc=5",
    "source": "kens5.com",
@@ -3988,7 +4028,7 @@
    "region": "int",
    "country": "",
    "image": "",
-   "domain": "kens5.com",
+   "domain": "fox8localfirst.com",
    "logo": "",
    "score": 3,
    "matched": [
@@ -3997,43 +4037,37 @@
     "trading card"
    ],
    "first_seen": "2026-11-09T09:03:09.930774+00:00",
-   "related": [],
-   "report_count": 1
+   "related": [
+    {
+     "title": "Trading card shops allegedly burglarized, NOPD and JPSO investigating - FOX 8 Local First",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQnN5NlJBVHdGNDJ5T0ozRFJfaFQxenlHYnMyVktfM2xaT2oxUWJNTHNJNFB5QktxMERuRmhmOG9ZLWN4dEhJbDB4bVBOd3JXT284M2dXdU80ODgtUkg4NmJGNzU5SDNoenVucUs2dEdULWJFZUVuZ3NydWVNZktRQmp3TDlhU3JVN2xEd2podkJXbHNHdUVxOFQwUlEwSk9TNy1B0gG3AUFVX3lxTE5MeEV6SDY0a1FmaUlDcjJrR3ZlZjB5eUhsMVFndjIwa2JHOVRYX2FmRFZfTzBwVjNaTGhUajZONXRpNUJtemJWWS1VSGZyek9XbkpzWHplUnV4SURHLXA5TjBlRnpPaHFJX3l6MWlTM085alRYN0lYMW42Qy1sZHhpZmZOMnBtb3FfMUw4OS11ME1lNGFhVjRmbE0xYW83a2ZIZ3hqa1hSUDJ0S3RRck1hRVpTM3Zkbw?oc=5",
+     "source": "FOX 8 Local First",
+     "published": "2026-10-29T07:00:00+00:00"
+    }
+   ],
+   "report_count": 2
   },
   {
-   "title": "Someone paid $660,000 for this PSA 10 Rayquaza. The card was real. The slab was fake.\n\n#pokemontcg #rayquaza",
-   "url": "https://bsky.app/profile/tcgvisor.bsky.social/post/3mzgifubsji2k",
-   "source": "@tcgvisor.bsky.social",
+   "title": "Vor fast 30 Jahren zog seine Mutter 21 Pokémon-Booster zu Weihnachten von ihm ein - jetzt hat er sie gefunden und sie sind fast 40.000 Euro wert - GamePro",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ05NaUEyMi1HQUw0VG9zTWlnQTZjVVp6V3F3dnhhdTFrREI4aWdKYWFobjFOTWxvUWwzTmZtX1QtQnk0cXlQY0g4aWttSDVMSHQwS3lUcGxlVlh4WmI0dE1NUkZRemlYLTFJNjBmelZocU9KMXlqWjhvYVM1eEJoYkVGS195OE1VWmNtRG91MFY1TkJDRWc?oc=5",
+   "source": "GamePro",
    "platform": "news",
-   "published": "2026-11-06T08:00:00+00:00",
-   "summary": "Someone paid $660,000 for this PSA 10 Rayquaza. The card was real. The slab was fake.\n\n#pokemontcg #rayquaza",
+   "published": "2026-11-07T08:00:00+00:00",
+   "summary": "Vor fast 30 Jahren zog seine Mutter 21 Pokémon-Booster zu Weihnachten von ihm ein - jetzt hat er sie gefunden und sie sind fast 40.000 Euro wert GamePro",
    "author": "",
    "category": "szene",
    "region": "de",
    "country": "",
    "image": "",
-   "domain": "pokemon.com",
+   "domain": "gamepro.de",
    "logo": "",
    "score": 1,
    "matched": [
     "news:de"
    ],
-   "first_seen": "2026-11-03T19:40:56.160349+00:00",
-   "related": [
-    {
-     "title": "Kartenvorschau: Mega-Rayquaza-ex aus Pokémon-Sammelkartenspiel: Mega-Entwicklung – Delta-Herrschaft - Pokemon.com",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR2stRlBHVWI1RE1TT2Q0akNmbnlsX210YjdEZTJTdzl3OEtfX3kxN1A0ZE51VU0xajkza0NPbDZLLThiTmwzeXd1blV1alM0TjZpcGtmeFJpdmZUYUlKTkdseVVTVDItQUJWMHlaRUxFR0NkQmN4QUFxZTRPWnFfRlAwZ0E5VkxUcnRPaEVPd242NjBxLXNMUnlQUEMxYnRqQVUyQWRJbXNJdEN0Y2twYmxwRzV5NnB2c2pKeFpNMmM0eXBwdFE?oc=5",
-     "source": "Pokemon.com",
-     "published": "2026-10-30T07:00:00+00:00"
-    },
-    {
-     "title": "In der neuen Pokémon-Sammelkartenspiel-Erweiterung Mega-Entwicklung – Delta-Herrschaft stellt sich ab heute Mega-Rayquaza-ex dem Kampf - TopTechNews",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQTFpZOUw4eFRFTEFOMDRzbzRpT3RKT3VBNE8xS0E4cURQYXRXcGM5REI3dU9QTGJVdUk1LXRhSEtfWHphNGV3RXhjdFF3T1UydkRtbEUzM0dHNTlQbGpRZk1VYmxKdC1hZDR6SzkyZjFZTnRmQ29XeVNERlREM0oxM20tb2tGNDF1Z3dlY1BHM2J2TEpYdnBXYWk1UkYybER6bERLMWdLV2kxVXVNbDM5dWVXV3lEd0pIWWlFVkhJU3lSVXBpUUhqYkJoTmJEazRfTjdaUjg3NVVEOUNsTUdlYjFXRDRPZ3NfMXUxV1VIanRUaVkxQTU5UmR3Tmg2bGhu?oc=5",
-     "source": "TopTechNews",
-     "published": "2026-11-06T08:00:00+00:00"
-    }
-   ],
-   "report_count": 3
+   "first_seen": "2026-11-07T23:03:42.498952+00:00",
+   "related": [],
+   "report_count": 1
   },
   {
    "title": "Bei „Skyracer“ in Minden: Einbrecher haben es auf Pokémon-Sammelkarten abgesehen - Mindener Tageblatt",
@@ -4118,38 +4152,6 @@
    "report_count": 1
   },
   {
-   "title": "Pokémon cards worth thousands stolen amid spate of Dorset burglaries - ITVX",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeUVWbmx0dDI2SHBmYzVLTDI4V29heWpBQ3NqYS1OaDZHRUJYWENHUnFzc1R5aGp6MVFOQmN1S01seUxpSGNab1YtbGhJanJrNjFpMVJ1LUxBWmlaMklqcFExQktmdno1aFhBQzViYXZKMTExN2pERVI2ZmgtaktNbGdKdWxTeThsV0JoNUhGaWt3bnJhV3dpbXhGaHEzODlQYWNTdElFS2Jac0Ftb2FGdl9n?oc=5",
-   "source": "ITVX",
-   "platform": "news",
-   "published": "2026-11-06T08:00:00+00:00",
-   "summary": "Pokémon cards worth thousands stolen amid spate of Dorset burglaries ITVX",
-   "author": "",
-   "category": "einbruch",
-   "region": "int",
-   "country": "",
-   "image": "",
-   "domain": "itvx.com",
-   "logo": "",
-   "score": 4,
-   "matched": [
-    "burglar",
-    "pokemon",
-    "pokémon",
-    "stolen"
-   ],
-   "first_seen": "2026-11-02T21:03:23.250691+00:00",
-   "related": [
-    {
-     "title": "Two commercial burglaries at Tacoma sports card shop spark $1,000 reward - KIRO 7 News Seattle",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdklFQVg1MWZYTWlEREc0dVdhQzhUVmxYYklSRWthbmRfYmJOVXBoQU9VYndaNFdFLVNhal9BeVlnYS1wNEptWFZUNV9ZNmk0T1NEYzFSQk9JVUNoY05pby1rUUYxUmdYOEhod2NQSHo5T3R5a251UXVuWm1IbjkzNDN3OFZYb3VJZnQ0TUY3Q193eklrRUk1MjY0NURFSE1OdXdGOXVxX000cGctSVpjTXlxLUdyd2huM1NaeDU3NjZzUXhGUjY00gHbAUFVX3lxTE9XRVNCU3p0WlpKcDJaN2hqdF9vM0NESjQ1NHRTaExEUTVuOTNnVmxsQWJOdnQzd2czNFpsdG1iOWtGRmxYaHdrQ0NhUU9BWE94WWFvdmxoeDQ2cDlXMWhjYXdmY2FqRnFfMkhnS2tTQU9yS0xEYUpnakphTmt1MGNBMHhQZEVEM0pFUlg4ZGtlV2wxeXBlUkNDcjZCUTBqRE4zbXJIZmxRdy0zNHFNRVhjb2EyU0xuQVdrdDZuX1RCX2M0Tjd2SWhUc253a3g4ZExDY1M3d1JtTlBJZw?oc=5",
-     "source": "KIRO 7 News Seattle",
-     "published": "2026-11-06T08:00:00+00:00"
-    }
-   ],
-   "report_count": 2
-  },
-  {
    "title": "Burglars Ram Truck Into Tacoma Card Shop - Wisevoter",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcmpwWE1YbVpiVmZHZndqZHJoSWdTdzdMclBYdlgxUW5uM0pqRnVMZ19YaDhLSktWQUhHVVR2eHl6NXFvTUxnM3FGY19HS1J0d2J4QU5Sa1R2WGtHVVZFQXl6Wm05RXdWSXhKVW1HaFBXT1Q1a0J4YVZ0aWF2VVNMYW5CWmp2d1BTX2pBWFZzMlE0enJVNWc?oc=5",
    "source": "Wisevoter",
@@ -4171,41 +4173,6 @@
    "first_seen": "2026-12-03T19:03:30.694371+00:00",
    "related": [],
    "report_count": 1
-  },
-  {
-   "title": "Die Erweiterung Mega-Entwicklung – Delta Herrschaft des Pokémon-Sammelkartenspiels ist jetzt erhältlich - Pokemon.com",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaGdGTlNDZTc2M0cwQWI3Q0FEUXV6UDloWEdtX3Q4bWtDT3JiOVVmRXZLM3Z4QkxDdlJ2QlFtOHNMM3c4cldXZGdiVW5oa2UwQkZhS2s4aUNIRFlvTElJVlJKQ1NKQkttZGZINHJ0OHlKU0dwYVFBMFVTVkp2aVh3NlUydEplbWFzbjh5ODk0TlNrdVpQZlJRblNtUGtydUQ1N3NQNHBwRkx2OHZFTGg4aFF3YWJ0U3IzMFJJUHNQU3dtNTYzd0dnclNHNFQyYUE?oc=5",
-   "source": "Pokemon.com",
-   "platform": "news",
-   "published": "2026-11-06T08:00:00+00:00",
-   "summary": "Die Erweiterung Mega-Entwicklung – Delta Herrschaft des Pokémon-Sammelkartenspiels ist jetzt erhältlich Pokemon.com",
-   "author": "",
-   "category": "szene",
-   "region": "de",
-   "country": "",
-   "image": "",
-   "domain": "gamepro.de",
-   "logo": "",
-   "score": 1,
-   "matched": [
-    "news:de"
-   ],
-   "first_seen": "2026-11-13T13:03:42.798188+00:00",
-   "related": [
-    {
-     "title": "Ab morgen bei Kaufland: Neue Pokémon TCG Booster \"Mega-Entwicklung Delta Herrschaft\" für 4,99 Euro - GamePro",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTDQxcHhXX3FKVXQ3VlVnd3hpV0hIeExYYU9xMWhQTm5FT1dLb2lpSC1RZXpZY2VKVFNLNWxmV2xOeWhmblA0WS1XQ2hGejM3YnVia3NHanh3dVF6QlBMZDdsdHJXT3h4VWJfXzdMVUtIdkVoMTI3c3llRG5VeDF0ZlVnSQ?oc=5",
-     "source": "GamePro",
-     "published": "2026-11-05T08:00:00+00:00"
-    },
-    {
-     "title": "Mega-Entwicklung – Delta-Herrschaft - Pokemon.com",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQWNlclZINVRfbmsxMnZBREUxZk8zVU1xSERoTS1mYWc1SHZhcy1tY2NlM19rRVk0WWRJYjFKcHRWdE00dDNpSkM1WG5FU0dfWUdUdG4zRW5NdE5sbjUxSll5TWNvWnE0bGtPSS1rYlBUUlZYZjZsNjVJYkZ2VGotNndlODhSeHB6R2VQdUo5Zw?oc=5",
-     "source": "Pokemon.com",
-     "published": "2026-11-06T08:00:00+00:00"
-    }
-   ],
-   "report_count": 3
   },
   {
    "title": "Neue Pokémon-Sammelkartenprodukte zum 30 Jahre-Set ab sofort auf Amazon verfügbar - Bisafans.de",
@@ -4237,6 +4204,41 @@
    "report_count": 2
   },
   {
+   "title": "Die Erweiterung Mega-Entwicklung – Delta-Herrschaft des Pokémon-Sammelkartenspiels erscheint am 6. November 2026 - Pokemon.com",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR0RWRVBIVzAzSW1ma2g3ck8yMUs5S3NSTUYyQU1MZXFFVTBsSWcwakJvM0drU2JoS2xMbUp6S3k1TFR1ZkNGQWY0aklwYjMtdUVvZ3UzaUFDZDB5LWs1SDdEWWdXY2dJeW4weGNBNW53dzl6R3d0emNIeHd1QURLNEcwQmdzR21mdElHR0tuR3dtYWxXdEpSUFJVUlYwYVFibHBXdzg0dVhBZmZoelNEWk1sVnBZSENUb05rb0tPWmZZbzNrZm5PQ0xGV1NzY0lFdnZFVkFQeEE?oc=5",
+   "source": "Pokemon.com",
+   "platform": "news",
+   "published": "2026-11-06T08:00:00+00:00",
+   "summary": "Die Erweiterung Mega-Entwicklung – Delta-Herrschaft des Pokémon-Sammelkartenspiels erscheint am 6. November 2026 Pokemon.com",
+   "author": "",
+   "category": "szene",
+   "region": "de",
+   "country": "",
+   "image": "",
+   "domain": "pokemon.com",
+   "logo": "",
+   "score": 1,
+   "matched": [
+    "news:de"
+   ],
+   "first_seen": "2026-08-20T14:03:23.367514+00:00",
+   "related": [
+    {
+     "title": "Sammle und kämpfe mit Mega-Entwicklung – Delta-Herrschaft in Pokémon-Sammelkartenspiel-Live - Pokemon.com",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU1d4dzZvLTRNLUJzOTJ1cEx2Rk5SNkU1Mm5pdnpwWWUwOWkybmZ2OXliamRIQ3MtN1EtZ2psRmx2SmsyV3NJY2hVTUlNdFVYN3UtT3RURU5HN0Z3d2x4Y1Zmc0pSLU1EMkVlOWNVM3VhSzJiU3Fwb0Q2OWo3LS1MVmwydUdsZHdrd3lGU0duUGtZVmJ2R1ZPMnRrdjZVQ0duU3doVVJ0VkljU1Y5NU9ydXBWTzI1YTNtQ05jTEs1Zw?oc=5",
+     "source": "Pokemon.com",
+     "published": "2026-11-05T08:00:00+00:00"
+    },
+    {
+     "title": "Pokémon-Sammelkartenspiel: Mega-Entwicklung – Delta-Herrschaft Kampfpass-Deck-Strategien - Pokemon.com",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa2FoT1BWd3VpV2FfcVhSOGtoYjdUSTJOcWQtcGlyUV9Fckw0aWpmeHREZEM0WlFLekJ4YmdFellvSUxHamtOZmxrcFpPUDFEdXdkNk1GTGpPWFNrc3NncFNXM1BRMWlybnRnSk5zdzNsUVl0Sm16YXFZYjBPRUp3VHFwSDl6TUFGSmNnUG9zeE5CRkg4MmIyVjl4ZWZCVkc1R3hscUVIem1XXzlRNDc1RG52YTA3bk1VY3pzWnZR?oc=5",
+     "source": "Pokemon.com",
+     "published": "2026-11-05T08:00:00+00:00"
+    }
+   ],
+   "report_count": 3
+  },
+  {
    "title": "Heute erschienen: Pokémon \"Delta-Herrschaft\" bekommt ihr bei Amazon zum Top-Preis! - GamePro",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcHozVmpRMlNhMEVIcEpNcGFKN3RCUGV4OGMwZ2xaMEdWSU9CTXp1T2RQWFk3eUZKdU9EWmlvNU1fODNxczBEc245M0I4Nmd0MnBsZHlQcUVwQklrdzROTHlSSXJsQV81c2dwSDFETElkQ3JjTDgyajBqanNjazNrc3BfWnpFTkJqWXM4Vm5SZkx6NldGdHdlQjV2VWE0LTVTeHZSN1pwUERfQQ?oc=5",
    "source": "GamePro",
@@ -4266,6 +4268,28 @@
    "report_count": 2
   },
   {
+   "title": "Emblem-Event zur Erweiterung „Duale Fusion“ in Pokémon-Sammelkartenspiel-Pocket gestartet - Bisafans.de",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYzFqT2g5SFF0a0tENFlkQ1dlbHh3Qy1rUzZYZXRzTGZyNmhvZUFMbmZ1SUNjY0c1b19hanZlamVMZ1YzT0R4VUtpRWlVTzFWRzFpZkJJTkxuQ0xobWNYQUl3RDMwNVJSdzNneFk1VFBvUzZIV2lCdmlMSkhNVEVhTmktcU45VE93V1VYZGdIVTNuUVdXdk1rSlJSaEZnSmI5a1o3NnVPSjEtTnMzSG5tcXV0QVpVRVpDMUlPeXMzejZPQjVXU2c3UmhCSmtMSE9xekJPM1d5UQ?oc=5",
+   "source": "Bisafans.de",
+   "platform": "news",
+   "published": "2026-11-06T08:00:00+00:00",
+   "summary": "Emblem-Event zur Erweiterung „Duale Fusion“ in Pokémon-Sammelkartenspiel-Pocket gestartet Bisafans.de",
+   "author": "",
+   "category": "szene",
+   "region": "de",
+   "country": "",
+   "image": "",
+   "domain": "bisafans.de",
+   "logo": "",
+   "score": 1,
+   "matched": [
+    "news:de"
+   ],
+   "first_seen": "2026-11-06T07:02:50.578724+00:00",
+   "related": [],
+   "report_count": 1
+  },
+  {
    "title": "Neues Set fürs Pokémon-Sammelkartenspiel: Delta-Herrschaft bringt weitere Mega-Entwicklungen in den Handel - Eurogamer.de",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeEpyZDRfa21waXJIckw5ZWFkNzVwTkRSMnhHMnFQckUwQTBkeEZsLXpCaURtcVlsTE5mdXVzLUFYOUVHRDlZQ2hlYVRhYVAwaVNEd0poemExTEd1bEtZWGtWbngtMHdyTUdvN3ZkcFoyM1FiTXZMOXYtd01OZlZuVA?oc=5",
    "source": "Eurogamer.de",
@@ -4288,24 +4312,24 @@
    "report_count": 1
   },
   {
-   "title": "Emblem-Event zur Erweiterung „Duale Fusion“ in Pokémon-Sammelkartenspiel-Pocket gestartet - Bisafans.de",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYzFqT2g5SFF0a0tENFlkQ1dlbHh3Qy1rUzZYZXRzTGZyNmhvZUFMbmZ1SUNjY0c1b19hanZlamVMZ1YzT0R4VUtpRWlVTzFWRzFpZkJJTkxuQ0xobWNYQUl3RDMwNVJSdzNneFk1VFBvUzZIV2lCdmlMSkhNVEVhTmktcU45VE93V1VYZGdIVTNuUVdXdk1rSlJSaEZnSmI5a1o3NnVPSjEtTnMzSG5tcXV0QVpVRVpDMUlPeXMzejZPQjVXU2c3UmhCSmtMSE9xekJPM1d5UQ?oc=5",
-   "source": "Bisafans.de",
+   "title": "Erhalte einen Blick hinter die Kulissen bei einem Mega-Entwicklung – Delta-Herrschaft Prerelease in Madrid, Spanien - Pokemon.com",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVnlrSTk2NHZVSXlTTWhGZUpTa3BzSGtDTUZHWnNQc2tSQUdPRVcyUWdneWpNc2gtbGVhZzFGdEZGSGdWUWVlUlVLQUx3OXBUVDVSNGhVRTJWMjRjQjg2QkM3OXQ1UGtVTUZlM01CeXlwMzZicmQ3LUVuNFh6aldvWUpVaHRwWi1KZlZTUWdNOVdCaWZDcndKWm1lRm9JR1U3cnQtZjBnZ2VILWV4ZU5tcHhSNHdDSHBiWkdoUlZaNXd2NFpmUk52MDExSk5ZNjg0VVV0d3lmM045VEYzb3JQaGtB?oc=5",
+   "source": "Pokemon.com",
    "platform": "news",
    "published": "2026-11-06T08:00:00+00:00",
-   "summary": "Emblem-Event zur Erweiterung „Duale Fusion“ in Pokémon-Sammelkartenspiel-Pocket gestartet Bisafans.de",
+   "summary": "Erhalte einen Blick hinter die Kulissen bei einem Mega-Entwicklung – Delta-Herrschaft Prerelease in Madrid, Spanien Pokemon.com",
    "author": "",
    "category": "szene",
    "region": "de",
    "country": "",
    "image": "",
-   "domain": "bisafans.de",
+   "domain": "pokemon.com",
    "logo": "",
    "score": 1,
    "matched": [
     "news:de"
    ],
-   "first_seen": "2026-11-06T07:02:50.578724+00:00",
+   "first_seen": "2026-11-06T15:03:11.061974+00:00",
    "related": [],
    "report_count": 1
   },
@@ -4330,6 +4354,33 @@
     "psa"
    ],
    "first_seen": "2026-11-09T19:03:17.240763+00:00",
+   "related": [],
+   "report_count": 1
+  },
+  {
+   "title": "POL-BO: Pokémon Gone: Sammelkarten bei Fahrschuleinbruch gestohlen - Presseportal",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMNFBLUTNiaTZucThkUmpTVENtWlJTZEYySmJBTHZaUmMyWVBKWUhvbE1lcWswelhXV2RXWVNjZGRDSkFoYkR2SHFGUHNtak5Fb1IxTkxyb25LdzltLWlqbUFlWXA?oc=5",
+   "source": "Presseportal",
+   "platform": "news",
+   "published": "2026-11-05T08:00:00+00:00",
+   "summary": "POL-BO: Pokémon Gone: Sammelkarten bei Fahrschuleinbruch gestohlen Presseportal",
+   "author": "",
+   "category": "einbruch",
+   "region": "de",
+   "country": "",
+   "image": "",
+   "domain": "presseportal.de",
+   "logo": "",
+   "score": 8,
+   "matched": [
+    "einbruch",
+    "gestohl",
+    "gestohlen",
+    "pokemon",
+    "pokémon",
+    "sammelkarten"
+   ],
+   "first_seen": "2026-11-05T11:03:17.708580+00:00",
    "related": [],
    "report_count": 1
   }
